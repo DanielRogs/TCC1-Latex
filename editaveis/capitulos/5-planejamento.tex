@@ -6,18 +6,18 @@
 % Evita o espaçamento vertical esticado quando tabelas fixas [H] vão para a página seguinte.
 \raggedbottom
 
-O planejamento do Cognita, módulo de estimativa do domínio de conceitos a ser incorporado ao Ecossistema CEDIS, compreende o alinhamento da visão do produto por meio da \textit{Lean Inception}, a especificação dos requisitos funcionais e não funcionais, a definição da arquitetura de integração, a modelagem das entidades e atributos de entrada, a prototipação das interfaces, o cronograma de desenvolvimento em ondas e o cronograma das demais atividades do TCC~2.
+O planejamento do Módulo Distribuído Cognita, módulo de estimativa do domínio de conceitos distribuído entre as aplicações do Ecossistema CEDIS, compreende o alinhamento da visão do produto por meio da \textit{Lean Inception}, a especificação dos requisitos funcionais e não funcionais, a definição da arquitetura de integração, a modelagem das entidades e atributos de entrada, a prototipação das interfaces, o cronograma de desenvolvimento em ondas e o cronograma das demais atividades do TCC~2.
 
 
 \section{Visão do Produto}
 \label{sec:visao-produto}
 
-Os artefatos de alinhamento estratégico produzidos durante a aplicação adaptada da \textit{Lean Inception} \cite{caroli_lean_2018} sustentam o levantamento e a priorização dos requisitos do módulo Cognita, orientando a definição do Produto Mínimo Viável (MVP) em consonância com as restrições arquiteturais e de privacidade do ecossistema.
+Os artefatos de alinhamento estratégico produzidos durante a aplicação adaptada da \textit{Lean Inception} \cite{caroli_lean_2018} sustentam o levantamento e a priorização dos requisitos do Módulo Distribuído Cognita, orientando a definição do Produto Mínimo Viável (MVP) em consonância com as restrições arquiteturais e de privacidade do ecossistema.
 
-A Figura~\ref{fig:logo-cognita} apresenta a logomarca do módulo, na qual a peça de quebra-cabeça representa que o Cognita é um módulo integrado ao Ecossistema CEDIS, e não um software independente.
+A Figura~\ref{fig:logo-cognita} apresenta a logomarca do módulo, na qual a peça de quebra-cabeça representa que o Cognita é um módulo distribuído e integrado aos produtos do Ecossistema CEDIS, e não um software independente.
 
 \begin{figure}[htb]
-\caption{Logomarca do módulo Cognita}
+\caption{Logomarca do Módulo Distribuído Cognita}
 \label{fig:logo-cognita}
 \centering
 \includegraphics[width=0.7\textwidth]{figuras/CognitaLogo.png}
@@ -27,9 +27,9 @@ A Figura~\ref{fig:logo-cognita} apresenta a logomarca do módulo, na qual a peç
 \subsection{Visão e Escopo}
 \label{subsec:visao-escopo}
 
-A primeira atividade da \textit{Lean Inception} consistiu na construção colaborativa da Declaração de Visão do Produto. O objetivo desse artefato é estabelecer um entendimento unificado sobre o propósito do módulo Cognita dentro do Ecossistema CEDIS, explicitando os segmentos de usuários atendidos, o problema central de diagnóstico pedagógico, a categoria técnica da solução, os benefícios esperados e o seu diferencial perante soluções de mercado \cite{caroli_lean_2018}.
+A primeira atividade da \textit{Lean Inception} consistiu na construção colaborativa da Declaração de Visão do Produto. O objetivo desse artefato é estabelecer um entendimento unificado sobre o propósito do Módulo Distribuído Cognita dentro do Ecossistema CEDIS, explicitando os segmentos de usuários atendidos, o problema central de diagnóstico pedagógico, a categoria técnica da solução, os benefícios esperados e o seu diferencial perante soluções de mercado \cite{caroli_lean_2018}.
 
-A partir do mapeamento das limitações analíticas atuais do ecossistema, que se concentra em métricas descritivas de engajamento e não acompanha longitudinalmente o domínio dos estudantes, identificou-se que o problema central manifesta-se em duas frentes complementares: a dificuldade do estudante em reconhecer com precisão suas próprias lacunas conceituais e a dificuldade do docente em diagnosticar quais conceitos específicos apresentam baixa absorção na turma. A Figura~\ref{fig:visao-produto} apresenta o quadro resultante da dinâmica de Visão do Produto realizada na \textit{Lean Inception}.
+A partir do mapeamento das limitações analíticas do ecossistema, que se concentra em métricas descritivas de engajamento e não realiza o acompanhamento longitudinal do domínio dos estudantes, identificou-se que o problema central manifesta-se em duas frentes complementares: a dificuldade do estudante em identificar suas lacunas conceituais e a dificuldade do docente em diagnosticar quais conceitos específicos apresentam baixa absorção na turma. A Figura~\ref{fig:visao-produto} apresenta o quadro resultante da dinâmica de Visão do Produto realizada na \textit{Lean Inception}.
 
 \begin{figure}[htb]
 \caption{Artefato da atividade de Visão do Produto na \textit{Lean Inception}}
@@ -39,30 +39,30 @@ A partir do mapeamento das limitações analíticas atuais do ecossistema, que s
 \legend{Fonte: Elaborado pelos autores.}
 \end{figure}
 
-Consolidando os elementos sintetizados na Figura~\ref{fig:visao-produto} no formato canônico de declaração preconizado por \citeonline{caroli_lean_2018}, a visão do produto do módulo Cognita é formalizada nos seguintes termos:
+Consolidando os elementos sintetizados na Figura~\ref{fig:visao-produto} no formato de declaração preconizado por \citeonline{caroli_lean_2018}, a visão do produto do módulo Cognita é formalizada nos seguintes termos:
 
 \begin{quote}
 \textbf{Para} professores (preferencialmente do Ecossistema CEDIS) e estudantes, \textbf{cujo} desafio reside na dificuldade de identificar, com precisão, quais conhecimentos de um conteúdo o estudante realmente compreende e quais conhecimentos de um ou mais conteúdos a turma efetivamente assimilou, \textbf{o} Módulo Cognita \textbf{é um} módulo de \textit{Knowledge Tracing} \textbf{que} facilita o reconhecimento de conceitos do que já se sabe e guia a compreensão do que ainda não se domina. \textbf{Diferente de} plataformas alternativas como ALEKS e CENTURY Tech, \textbf{nosso produto} indica individualmente aos alunos os tópicos que ainda não dominam e sinaliza aos professores os conteúdos com menor índice de assimilação pela turma.
 \end{quote}
 
-Essa visão define duas diretrizes para os requisitos. A primeira é o ciclo duplo de \textit{feedback}: no nível individual, o Cognita apoia a autorregulação do estudante, apontando os conceitos que ele ainda não domina; no nível coletivo, apoia as decisões pedagógicas do professor, destacando as dificuldades da turma sem depender apenas de médias de acerto. A segunda é o posicionamento do módulo em relação às plataformas adaptativas tomadas como referência na \textit{Lean Inception}: o \textbf{ALEKS} e a \textbf{CENTURY Tech}.
+A Declaração de Visão do Produto define duas diretrizes para os requisitos. A primeira é o ciclo duplo de \textit{feedback}: no nível individual, o Cognita apoia a autorregulação do estudante, apontando os conceitos que ele ainda não domina; no nível coletivo, apoia as decisões pedagógicas do professor, destacando as dificuldades da turma sem depender apenas de médias de acerto. A segunda é o posicionamento do módulo em relação às plataformas adaptativas tomadas como referência na \textit{Lean Inception}: o \textbf{ALEKS} e a \textbf{CENTURY Tech}.
 
 \subsubsection{Análise das Alternativas: ALEKS e CENTURY Tech}
 \label{subsubsec:analise-alternativas}
 
-O \textbf{ALEKS}\footnote{Disponível em \url{https://www.aleks.com}} (\textit{Assessment and LEarning in Knowledge Spaces}) é um sistema de avaliação e tutoria fundamentado na Teoria de Espaços de Conhecimento (\textit{Knowledge Space Theory}, KST) \cite{falmagne_learning_2011}. Nessa teoria, um domínio curricular é modelado como um conjunto de conceitos interdependentes, e o estado de conhecimento do estudante corresponde ao subconjunto de conceitos que ele domina. Por meio de avaliações adaptativas, o sistema seleciona questões para localizar esse estado e indica tanto o que o estudante já domina quanto o que ele está pronto para aprender a seguir. O ALEKS, contudo, opera sobre o seu próprio catálogo de cursos e questões.
+O \textbf{ALEKS}\footnote{Disponível em \url{https://www.aleks.com}} (\textit{Assessment and LEarning in Knowledge Spaces}) é um sistema de avaliação e tutoria fundamentado na Teoria de Espaços de Conhecimento (\textit{Knowledge Space Theory}, KST) \cite{falmagne_learning_2011}. Nessa teoria, um domínio curricular é modelado como um conjunto de conceitos interdependentes, e o estado de conhecimento do estudante corresponde ao subconjunto de conceitos que ele domina. Por meio de avaliações adaptativas, o sistema seleciona questões para localizar esse estado e indica tanto o que o estudante já domina quanto o que ele está pronto para aprender a seguir. O funcionamento do ALEKS restringe-se ao catálogo de cursos e questões da própria plataforma.
 
 A \textbf{CENTURY Tech}\footnote{Disponível em \url{https://www.century.tech}} é uma plataforma comercial de ensino adaptativo organizada em torno de microaulas denominadas \textit{nuggets}, que combinam conteúdo e questões avaliativas. A partir das respostas dos estudantes, a plataforma recomenda ao estudante os tópicos que deve reforçar e oferece ao docente um painel com a situação da turma e de cada estudante. Assim como o ALEKS, opera sobre os seus próprios conteúdos.
 
-A Tabela~\ref{tab:comparativo-alternativas} sintetiza a comparação entre o ALEKS, a CENTURY Tech e o módulo Cognita, evidenciando como o estudo dessas duas ferramentas orientou a proposta de valor do produto.
+A Tabela~\ref{tab:comparativo-alternativas} sintetiza a comparação entre o ALEKS, a CENTURY Tech e o Módulo Distribuído Cognita, evidenciando como o estudo dessas duas ferramentas orientou a proposta de valor do produto.
 
 \begin{table}[htb]
-\caption{Comparativo entre as plataformas estudadas (ALEKS e CENTURY Tech) e o módulo Cognita}
+\caption{Comparativo entre as plataformas estudadas (ALEKS e CENTURY Tech) e o Módulo Distribuído Cognita}
 \label{tab:comparativo-alternativas}
 \centering
 \begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X}
 \hline
-\textbf{Critério} & \textbf{ALEKS} & \textbf{CENTURY Tech} & \textbf{Módulo Cognita} \\
+\textbf{Critério} & \textbf{ALEKS} & \textbf{CENTURY Tech} & \textbf{Módulo Distribuído Cognita} \\
 \hline
 \textbf{Abordagem de diagnóstico} & Avaliação adaptativa baseada em \textit{Knowledge Space Theory} (KST) e grafos de pré-requisitos. & Modelos contínuos de IA e rastreamento de desempenho sobre microaulas (\textit{nuggets}). & \textit{Knowledge Tracing} aplicado a eventos e respostas de múltiplas fontes do Ecossistema CEDIS. \\
 \hline
@@ -70,7 +70,7 @@ A Tabela~\ref{tab:comparativo-alternativas} sintetiza a comparação entre o ALE
 \hline
 \textbf{Retorno ao professor} & Relatórios de progresso curricular e domínio por tópico. & Painel com a situação da turma e de cada estudante. & Sinalização dos conceitos e conteúdos com menor índice de absorção pela turma. \\
 \hline
-\textbf{Acoplamento e conteúdo} & Opera sobre o catálogo de cursos e questões da própria plataforma. & Opera sobre os \textit{nuggets} da própria plataforma. & Módulo nativo acoplado ao Ecossistema CEDIS; opera sobre mapas e \textit{decks} criados pelos docentes. \\
+\textbf{Acoplamento e conteúdo} & Opera sobre o catálogo de cursos e questões da própria plataforma. & Opera sobre os \textit{nuggets} da própria plataforma. & Módulo distribuído acoplado ao Ecossistema CEDIS; opera sobre mapas e \textit{decks} criados pelos docentes. \\
 \hline
 \textbf{Privacidade e governança} & Dados mantidos pelo fornecedor da plataforma. & Dados mantidos pelo fornecedor da plataforma. & Arquitetura \textit{LGPD-first} e \textit{Privacy by Design}, integrada ao consentimento do Learning Passport. \\
 \hline
@@ -78,12 +78,12 @@ A Tabela~\ref{tab:comparativo-alternativas} sintetiza a comparação entre o ALE
 \legend{Fonte: Elaborado pelos autores.}
 \end{table}
 
-Dessa forma, enquanto o ALEKS inspira a representação estruturada do domínio conceitual e a CENTURY Tech referencia a entrega simultânea de diagnósticos acionáveis para estudantes e professores, o módulo Cognita diferencia-se por transpor essas capacidades para a arquitetura distribuída do Ecossistema CEDIS. Em vez de exigir que docentes e estudantes migrem para uma ferramenta externa, o Cognita aproveita os \textit{decks} publicados no Deck Manager, as respostas coletadas em sala pelo CEDIS Slides, os conceitos e os questionários do Concept Studio + Questionários, a exploração de conceitos no Atlas do Conhecimento e a gestão de identidade consentida do Learning Passport.
+Enquanto o ALEKS inspira a representação estruturada do domínio conceitual e a CENTURY Tech referencia a entrega simultânea de diagnósticos para estudantes e professores, o Módulo Distribuído Cognita diferencia-se por transpor a inferência de domínio e a recomendação formativa para a arquitetura distribuída do Ecossistema CEDIS. Em vez de exigir que docentes e estudantes migrem para uma ferramenta externa, o Cognita aproveita os \textit{decks} publicados no Deck Manager, as respostas coletadas em sala pelo CEDIS Slides, os conceitos e os questionários do Concept Studio + Questionários, a exploração de conceitos no Atlas do Conhecimento e a gestão de identidade consentida do Learning Passport.
 
 \subsubsection{Delimitação de Escopo: É/Não é/Faz/Não faz}
 \label{subsubsec:e-nao-e-faz-nao-faz}
 
-Em complemento à Declaração de Visão do Produto, executou-se a segunda dinâmica da \textit{Lean Inception}: a matriz \textbf{É/Não é/Faz/Não faz} \cite{caroli_lean_2018}. Em projetos de engenharia de software que combinam análise de dados educacionais e inteligência artificial, é frequente o surgimento de ambiguidades acerca da autonomia decisória do algoritmo, das fronteiras arquiteturais do componente e das implicações éticas de privacidade. Essa atividade busca eliminar tais interpretações divergentes ao confrontar explicitamente as classificações positivas (identidade e capacidades funcionais do sistema) com as restrições negativas (o que o sistema não representa e as ações que estão expressamente vedadas ou fora de seu escopo). A Figura~\ref{fig:detalhes-modulo} apresenta o artefato visual resultante dessa etapa.
+Em complemento à Declaração de Visão do Produto, executou-se a segunda dinâmica da \textit{Lean Inception}: a matriz \textbf{É/Não é/Faz/Não faz} \cite{caroli_lean_2018}. Em projetos de engenharia de software que combinam análise de dados educacionais e inteligência artificial, podem surgir ambiguidades acerca da autonomia decisória do algoritmo, das fronteiras arquiteturais do componente e das implicações éticas de privacidade. A matriz \textbf{É/Não é/Faz/Não faz} elimina interpretações divergentes ao confrontar as classificações positivas (identidade e capacidades funcionais do sistema) com as restrições negativas (o que o sistema não representa e as ações que estão vedadas ou fora de seu escopo). A Figura~\ref{fig:detalhes-modulo} apresenta o artefato visual resultante dessa etapa.
 
 \begin{figure}[htb]
 \caption{Artefato da atividade ``É/Não é/Faz/Não faz'' na \textit{Lean Inception}}
@@ -93,53 +93,53 @@ Em complemento à Declaração de Visão do Produto, executou-se a segunda dinâ
 \legend{Fonte: Elaborado pelos autores.}
 \end{figure}
 
-O desdobramento analítico de cada quadrante da Figura~\ref{fig:detalhes-modulo} estabelece premissas técnicas, pedagógicas e regulatórias que condicionam diretamente os requisitos funcionais e não funcionais do módulo Cognita:
+O desdobramento analítico de cada quadrante da Figura~\ref{fig:detalhes-modulo} estabelece premissas técnicas, pedagógicas e regulatórias que condicionam os requisitos funcionais e não funcionais do Módulo Distribuído Cognita:
 
 \begin{enumerate}
     \item \textbf{O software É (Natureza e papel arquitetural):}
     \begin{itemize}
-        \item \textbf{Apenas um módulo pertencente a um software maior:} O Cognita não constitui um ambiente virtual de aprendizagem autônomo, mas sim um módulo analítico especializado concebido para operar no interior do Ecossistema CEDIS, acoplando-se nativamente à camada do CEDIS Learning Analytics.
-        \item \textbf{Componente integrado por API:} Sua comunicação com os demais produtos do ecossistema (Deck Manager, CEDIS Slides, Concept Studio, Atlas do Conhecimento e Learning Passport) ocorre de maneira estritamente desacoplada, mediada por contratos explícitos de API e pelos protocolos de segurança e autenticidade já padronizados na plataforma (OAuth2, OIDC e HMAC).
-        \item \textbf{Um modelo preditivo e um serviço de modelagem de conhecimento do estudante:} No plano computacional, a essência do módulo reside na manutenção e atualização contínua de uma representação probabilística do estado cognitivo latente de cada estudante, inferindo o grau de domínio sobre conceitos específicos a partir de evidências observáveis de interação.
-        \item \textbf{Um apoio a decisões pedagógicas:} No plano educacional, o módulo funciona como um sistema de apoio à decisão (\textit{Decision Support System}), que subsidia tanto a autorregulação do estudo pelo estudante quanto o replanejamento didático pelo docente.
+        \item \textbf{Um módulo distribuído pertencente a um software maior:} O Cognita não constitui um ambiente virtual de aprendizagem autônomo, mas um módulo analítico distribuído concebido para operar no interior do Ecossistema CEDIS, acoplado à camada do CEDIS Learning Analytics e com elementos distribuídos entre as aplicações do ecossistema.
+        \item \textbf{Componente integrado por API:} Sua comunicação com os demais produtos do ecossistema (Deck Manager, CEDIS Slides, Concept Studio, Atlas do Conhecimento e Learning Passport) ocorre de maneira desacoplada, mediada por contratos de API e pelos protocolos de segurança e autenticidade padronizados na plataforma (OAuth2, OIDC e HMAC).
+        \item \textbf{Um modelo preditivo e um serviço de modelagem de conhecimento do estudante:} O módulo mantém e atualiza uma representação probabilística do estado cognitivo latente de cada estudante, inferindo o grau de domínio sobre conceitos a partir de evidências observáveis de interação.
+        \item \textbf{Um apoio a decisões pedagógicas:} O módulo funciona como um sistema de apoio à decisão (\textit{Decision Support System}), subsidiando a autorregulação do estudo pelo estudante e o replanejamento didático pelo docente.
     \end{itemize}
 
     \item \textbf{O software NÃO É (Restrições de identidade do sistema):}
     \begin{itemize}
-        \item \textbf{Independente:} O Cognita não opera de forma isolada (\textit{standalone}), dependendo estruturalmente da coleta de respostas no CEDIS Slides, da gestão operacional do Deck Manager e do mapeamento de conceitos e dos questionários do Concept Studio + Questionários.
-        \item \textbf{Um sistema que identifica estudantes:} Em conformidade estrita com os princípios de \textit{Privacy by Design} \cite{cavoukian_privacy_2009} e a diretriz \textit{LGPD-first} do ecossistema, o módulo não atua como ferramenta de identificação civil ou vigilância individualizada. A associação longitudinal de interações apoia-se exclusivamente em identificadores pseudonimizados de passaportes com consentimento explícito (\textit{opt-in}), gerido pelo CEDIS Learning Passport.
-        \item \textbf{Um Sistema de Tutor Inteligente (\textit{Intelligent Tutoring System}, ITS):} Diferentemente de um ITS completo, que controla o fluxo instrucional passo a passo, ministra explicações teóricas automatizadas e gera novos problemas em tempo real, o Cognita atua especificamente na camada diagnóstica de rastreamento de conhecimento (\textit{Knowledge Tracing}), delegando a autoria e a apresentação de conteúdos aos produtos existentes do ecossistema.
-        \item \textbf{Um avaliador oficial de nota ou aprovação:} O módulo possui caráter estritamente formativo e diagnóstico, não substituindo instrumentos somativos formais nem detendo autoridade acadêmica para atribuir menções ou aprovar ou reprovar estudantes.
+        \item \textbf{Independente:} O Cognita não opera de forma isolada (\textit{standalone}), dependendo da coleta de respostas no CEDIS Slides, da gestão operacional do Deck Manager e do mapeamento de conceitos e dos questionários do Concept Studio + Questionários.
+        \item \textbf{Um sistema que identifica estudantes:} Em conformidade com os princípios de \textit{Privacy by Design} \cite{cavoukian_privacy_2009} e a diretriz \textit{LGPD-first} do ecossistema, o módulo não atua como ferramenta de identificação civil ou vigilância individualizada. A associação longitudinal de interações apoia-se em identificadores pseudonimizados de passaportes com consentimento explícito (\textit{opt-in}), gerido pelo CEDIS Learning Passport.
+        \item \textbf{Um Sistema de Tutor Inteligente (\textit{Intelligent Tutoring System}, ITS):} Enquanto um ITS completo controla o fluxo instrucional passo a passo, ministra explicações teóricas automatizadas e gera novos problemas em tempo real, o Cognita atua na camada diagnóstica de rastreamento de conhecimento (\textit{Knowledge Tracing}), delegando a autoria e a apresentação de conteúdos aos produtos existentes do ecossistema.
+        \item \textbf{Um avaliador oficial de nota ou aprovação:} O módulo possui caráter formativo e diagnóstico, não substituindo instrumentos somativos formais nem detendo autoridade acadêmica para atribuir menções ou aprovar ou reprovar estudantes.
     \end{itemize}
 
     \item \textbf{O software FAZ (Responsabilidades funcionais e analíticas):}
     \begin{itemize}
-        \item \textbf{Processa telemetria histórica:} O módulo consome e reconcilia séries temporais de eventos de aprendizagem e respostas persistidas (vinculadas por entidades como \textit{LearningAnalyticsIngestLink} e \textit{QuestionActivityMap}), transformando registros operacionais brutos em vetores de atributos (\textit{features}) cronologicamente ordenados.
+        \item \textbf{Processa telemetria histórica:} O módulo consome e reconcilia séries temporais de eventos de aprendizagem e respostas persistidas (vinculadas por entidades como \textit{LearningAnalyticsIngestLink} e \textit{QuestionActivityMap}), transformando registros operacionais brutos em vetores de atributos (\textit{features}) ordenados no tempo.
         \item \textbf{Estima o domínio de conceitos do estudante:} Aplicando algoritmos de \textit{Knowledge Tracing} sobre a sequência histórica de acertos, erros e interações, o serviço calcula a probabilidade atualizada de domínio de cada conceito mapeado para o estudante.
-        \item \textbf{Orienta individualmente os conceitos recomendáveis para estudo:} A partir das probabilidades inferidas, identifica as lacunas conceituais mais críticas do estudante e disponibiliza indicações individualizadas sobre quais tópicos demandam revisão prioritária.
-        \item \textbf{Agrega dados para o professor visualizar:} Consolida as estimativas individuais de domínio em indicadores coletivos por turma e por conceito, respeitando regras de supressão e \textit{k}-anonimato, permitindo ao docente visualizar com clareza os conteúdos com menor índice de absorção.
-        \item \textbf{Retreinamento recorrente com os novos dados (dentro de uma janela temporal):} Para evitar a degradação preditiva decorrente de mudanças no perfil das turmas ou na estrutura dos materiais (\textit{concept drift}), o \textit{pipeline} do módulo executa ciclos periódicos de retreinamento do modelo dentro de janelas temporais predefinidas, incorporando os novos lotes de interações consolidadas no ecossistema.
+        \item \textbf{Orienta individualmente os conceitos recomendáveis para estudo:} A partir das probabilidades inferidas, identifica as lacunas conceituais do estudante e disponibiliza indicações por estudante sobre quais tópicos demandam revisão prioritária.
+        \item \textbf{Agrega dados para o professor visualizar:} Consolida as estimativas individuais de domínio em indicadores coletivos por turma e por conceito, respeitando regras de supressão e \textit{k}-anonimato, permitindo ao docente visualizar os conteúdos com menor índice de absorção.
+        \item \textbf{Retreinamento recorrente com os novos dados (dentro de uma janela temporal):} Para evitar a degradação preditiva decorrente de mudanças no perfil das turmas ou na estrutura dos materiais (\textit{concept drift}), o \textit{pipeline} do módulo executa ciclos de retreinamento do modelo dentro de janelas temporais predefinidas, incorporando os novos lotes de interações consolidadas no ecossistema.
     \end{itemize}
 
     \item \textbf{O software NÃO FAZ (Fronteiras negativas de comportamento):}
     \begin{itemize}
         \item \textbf{Previsão de notas finais:} O escopo preditivo restringe-se à estimativa de domínio por conceito no curto e médio prazo, não realizando regressão ou classificação voltada a prever a nota ou menção final do estudante na disciplina.
-        \item \textbf{Prescreve metodologias ao professor:} Embora sinalize quais conceitos apresentam déficit de absorção na turma, o Cognita não impõe nem prescreve qual abordagem pedagógica ou didática o docente deve adotar em sala de aula, preservando integralmente a autonomia e o julgamento profissional do educador.
-        \item \textbf{Avalia conceitos não mapeados:} A inferência de domínio exige que as questões e atividades respondidas possuam vínculo explícito com conceitos cadastrados no banco semântico do ecossistema (via \textit{QuestionActivityMap}); interações em atividades sem conceitos previamente associados não são objeto de adivinhação ou inferência arbitrária pelo modelo.
-        \item \textbf{Expõe alunos individualmente para a turma ou ecossistema:} É expressamente vedada qualquer funcionalidade de ranqueamento público, comparação nominal ostensiva ou exposição das vulnerabilidades cognitivas de um estudante para seus pares ou para terceiros não autorizados.
-        \item \textbf{Proíbe de prosseguir a trilha do estudante:} As recomendações geradas pelo Cognita têm natureza consultiva e orientadora (\textit{soft guidance}); o módulo não aplica bloqueios rígidos (\textit{hard gating}) que impeçam o estudante de navegar livremente pelos \textit{decks} do CEDIS Slides ou explorar novos nós no Atlas do Conhecimento.
+        \item \textbf{Prescreve metodologias ao professor:} Embora sinalize quais conceitos apresentam déficit de absorção na turma, o Cognita não impõe nem prescreve qual abordagem pedagógica ou didática o docente deve adotar em sala de aula, preservando a autonomia e o julgamento profissional do educador.
+        \item \textbf{Avalia conceitos não mapeados:} A inferência de domínio exige que as questões e atividades respondidas possuam vínculo com conceitos cadastrados no banco semântico do ecossistema (via \textit{QuestionActivityMap}); interações em atividades sem conceitos associados não são objeto de inferência pelo modelo.
+        \item \textbf{Expõe alunos individualmente para a turma ou ecossistema:} É vedada qualquer funcionalidade de ranqueamento público, comparação nominal ou exposição das vulnerabilidades cognitivas de um estudante para seus pares ou para terceiros não autorizados.
+        \item \textbf{Proíbe de prosseguir a trilha do estudante:} As recomendações geradas pelo Cognita têm natureza consultiva e orientadora (\textit{soft guidance}); o módulo não aplica bloqueios rígidos (\textit{hard gating}) que impeçam o estudante de navegar pelos \textit{decks} do CEDIS Slides ou explorar novos nós no Atlas do Conhecimento.
     \end{itemize}
 \end{enumerate}
 
 \subsection{Personas}
 \label{subsec:personas}
 
-Na metodologia \textit{Lean Inception}, a modelagem de personas tem por finalidade humanizar e tangibilizar os segmentos de usuários identificados na Visão do Produto, evitando que a especificação de requisitos se baseie em suposições genéricas sobre um ``usuário médio'' \cite{caroli_lean_2018}. Cada persona sintetiza um arquétipo realista de ator que interage com o Ecossistema CEDIS, estruturado em quatro dimensões: identificação representativa (\textbf{Nome e Imagem}), contexto demográfico e acadêmico (\textbf{Perfil}), traços comportamentais e cognitivos (\textbf{Características Intrínsecas}) e demandas diretas em relação à solução (\textbf{Necessidades}). Ao todo, foram mapeadas três personas complementares para orientar as histórias de usuário do módulo Cognita, sendo todas elas submetidas à revisão e validação direta junto ao cliente do projeto, de modo a assegurar sua aderência à realidade operacional e pedagógica do ecossistema.
+Na metodologia \textit{Lean Inception}, a modelagem de personas tem por finalidade humanizar e tangibilizar os segmentos de usuários identificados na Visão do Produto, evitando que a especificação de requisitos se baseie em suposições genéricas sobre um ``usuário médio'' \cite{caroli_lean_2018}. Cada persona sintetiza um arquétipo de ator que interage com o Ecossistema CEDIS, estruturado em quatro dimensões: identificação representativa (\textbf{Nome e Imagem}), contexto demográfico e acadêmico (\textbf{Perfil}), traços comportamentais e cognitivos (\textbf{Características Intrínsecas}) e demandas em relação à solução (\textbf{Necessidades}). Foram mapeadas três personas complementares para orientar as histórias de usuário do módulo distribuído Cognita, submetidas à revisão e validação junto ao cliente do projeto, assegurando aderência à realidade operacional e pedagógica do ecossistema.
 
 \subsubsection{Persona 1: Estudante de Engenharia de Software (João Guilherme / Marina Silva)}
 \label{subsubsec:persona-1}
 
-A primeira persona, personificada pelos perfis equivalentes de \textbf{João Guilherme} e \textbf{Marina Silva}, representa o público-alvo primário da camada de retorno individual do Cognita: o estudante de graduação inserido em disciplinas técnicas de alta carga conceitual na Universidade de Brasília (UnB). A Figura~\ref{fig:persona-1} apresenta o quadro construído para essa persona durante a dinâmica colaborativa.
+A primeira persona, representada pelos perfis equivalentes de \textbf{João Guilherme} e \textbf{Marina Silva}, modela o público-alvo da camada de retorno individual do Cognita: o estudante de graduação matriculado em disciplinas técnicas na Universidade de Brasília (UnB). A Figura~\ref{fig:persona-1} apresenta o quadro construído para a Persona~1 durante a dinâmica colaborativa.
 
 \begin{figure}[htb]
 \caption{Artefato da Persona 1 (Estudante de Engenharia de Software) na \textit{Lean Inception}}
@@ -149,37 +149,37 @@ A primeira persona, personificada pelos perfis equivalentes de \textbf{João Gui
 \legend{Fonte: Elaborado pelos autores.}
 \end{figure}
 
-A análise detalhada dos quatro quadrantes da Figura~\ref{fig:persona-1} revela como o contexto cotidiano e os hábitos de estudo desse perfil condicionam tanto os requisitos funcionais de recomendação quanto os atributos de qualidade (requisitos não funcionais) do módulo Cognita:
+A análise dos quatro quadrantes da Figura~\ref{fig:persona-1} explicita como o contexto acadêmico e os hábitos de estudo da Persona~1 condicionam os requisitos funcionais de recomendação e os requisitos não funcionais de desempenho do módulo distribuído Cognita:
 
 \begin{enumerate}
     \item \textbf{Perfil (Contexto demográfico, acadêmico e dor central):}
     \begin{itemize}
-        \item \textbf{Estudante de graduação da UnB em Engenharia de Software:} Trata-se de um estudante em fase intermediária ou avançada do curso, submetido a disciplinas cujos conteúdos possuem forte encadeamento de pré-requisitos lógicos e arquiteturais (como estruturas de dados, arquitetura de software, bancos de dados e aprendizagem de máquina).
-        \item \textbf{Vida corrida:} A rotina acadêmica intensa, frequentemente conciliada com estágios, iniciação científica, projetos integradores e deslocamentos, deixa pouco tempo livre para o estudo extraclasse.
-        \item \textbf{Familiaridade com o mundo digital:} Por atuar na área de tecnologia, possui alta proficiência no uso de aplicações web e móveis, esperando interfaces intuitivas, modernas e sem fricção operacional.
-        \item \textbf{Dificuldade em saber o que estudar para reforçar conteúdos:} Diante de ementas extensas e múltiplos \textit{decks} de aula, o estudante não consegue isolar com precisão qual conceito de base não foi compreendido quando erra um exercício mais complexo, resultando em perda de tempo com revisões amplas e pouco efetivas.
+        \item \textbf{Estudante de graduação da UnB em Engenharia de Software:} Trata-se de um estudante em fase intermediária ou avançada do curso, matriculado em disciplinas cujos conteúdos possuem encadeamento de pré-requisitos lógicos e arquiteturais (como estruturas de dados, arquitetura de software, bancos de dados e aprendizagem de máquina).
+        \item \textbf{Vida corrida:} A rotina acadêmica conciliada com estágios, iniciação científica, projetos integradores e deslocamentos reduz o tempo disponível para estudo extraclasse.
+        \item \textbf{Familiaridade com o mundo digital:} Por atuar na área de tecnologia, possui fluência no uso de aplicações web e móveis, demandando interfaces intuitivas e de resposta rápida.
+        \item \textbf{Dificuldade em saber o que estudar para reforçar conteúdos:} Diante de ementas extensas e dos \textit{decks} de aula, o estudante não consegue isolar qual conceito de base não foi compreendido quando erra um exercício, levando a revisões não direcionadas.
     \end{itemize}
 
     \item \textbf{Características Intrínsecas (Comportamento e atitude de aprendizagem):}
     \begin{itemize}
-        \item \textbf{Autodidata, estudioso(a), mas com dificuldade em priorizar:} O estudante possui iniciativa e disposição para buscar o conhecimento por conta própria nos materiais do Ecossistema CEDIS (como o Atlas do Conhecimento e os \textit{decks} do CEDIS Slides). Entretanto, sem um diagnóstico externo calibrado, tende a dispersar esforço estudando tópicos que já domina ou tentando avançar sem consolidar lacunas anteriores.
-        \item \textbf{Reservado(a) em sala de aula (não tira dúvidas):} Por timidez, receio de exposição perante a turma ou pela própria percepção tardia da dúvida, esse estudante raramente interrompe a aula expositiva para questionar o professor. Esse traço justifica dois pilares do Cognita: o fornecimento de um canal privado e não estigmatizante de diagnóstico ao estudante e a sinalização agregada ao docente sobre dúvidas silenciosas da turma.
-        \item \textbf{Passa horas usando celular e PC e é impaciente com plataformas lentas:} O hábito de alternar entre o dispositivo móvel (utilizado para responder atividades em tempo real no CEDIS Slides durante a aula) e o computador pessoal (utilizado em sessões de estudo focado) exige que o ecossistema e o módulo analítico apresentem alta responsividade e baixa latência no processamento e exibição das estimativas de domínio.
-        \item \textbf{Motivado(a) pelo progresso concreto:} Perceber a própria evolução, isto é, ver que um conceito antes deficitário passou ao estado de domínio após a prática, estimula o engajamento contínuo desse perfil.
+        \item \textbf{Autodidata, estudioso(a), mas com dificuldade em priorizar:} O estudante possui iniciativa para consultar os materiais do Ecossistema CEDIS (como o Atlas do Conhecimento e os \textit{decks} do CEDIS Slides), mas, sem um diagnóstico calibrado, dispersa esforço estudando tópicos que já domina ou avança sem consolidar lacunas anteriores.
+        \item \textbf{Reservado(a) em sala de aula (não tira dúvidas):} Por receio de exposição perante a turma ou pela percepção tardia da dúvida, esse estudante evita interromper a aula expositiva para questionar o professor. Esse comportamento fundamenta dois pilares do Cognita: o fornecimento de um canal privado e não estigmatizante de diagnóstico ao estudante e a sinalização agregada ao docente sobre dificuldades não verbalizadas em sala.
+        \item \textbf{Passa horas usando celular e PC e é impaciente com plataformas lentas:} A alternância entre o dispositivo móvel (utilizado para responder atividades em tempo real no CEDIS Slides durante a aula) e o computador pessoal (utilizado em sessões de estudo extraclasse) impõe requisitos de responsividade de interface e baixa latência no processamento e exibição das estimativas de domínio.
+        \item \textbf{Motivado(a) pelo progresso concreto:} Visualizar a própria evolução, constatando que um conceito antes classificado como ``a revisar'' atingiu o estado de domínio após a prática, estimula o engajamento na plataforma.
     \end{itemize}
 
-    \item \textbf{Necessidades (Objetivos de valor esperados do módulo Cognita):}
+    \item \textbf{Necessidades (Objetivos de valor esperados do Módulo Distribuído Cognita):}
     \begin{itemize}
-        \item \textbf{Saber o que estudar de forma rápida:} Dada sua rotina sobrecarregada e a dificuldade de priorização, a persona necessita que o sistema traduza imediatamente seu histórico de interações em um apontamento direto dos conceitos prioritários que requerem reforço, eliminando o tempo gasto procurando o que revisar.
-        \item \textbf{Ter a confiança de ter aprendido ou não os conteúdos:} Mais do que visualizar o gabarito de uma questão isolada, o estudante precisa de um indicador confiável, fundamentado pelo modelo de \textit{Knowledge Tracing}, que valide se sua compreensão do conceito subjacente é sólida ou se o acerto pontual ainda mascara uma fragilidade cognitiva.
-        \item \textbf{Ser motivado a persistir estudando:} O retorno visual sobre a evolução de seu estado de conhecimento ao longo do semestre deve reforçar sua autoeficácia acadêmica, estimulando a persistência na resolução de atividades e no fechamento progressivo das lacunas identificadas.
+        \item \textbf{Saber o que estudar de forma rápida:} Dada a restrição de tempo extraclasse e a dificuldade de priorização, a persona necessita que o sistema traduza o histórico de interações em uma lista ordenada dos conceitos prioritários que requerem reforço.
+        \item \textbf{Ter a confiança de ter aprendido ou não os conteúdos:} Mais do que visualizar o gabarito de uma questão isolada, o estudante precisa de um indicador fundamentado pelo modelo de \textit{Knowledge Tracing} que diferencie domínio consolidado de acertos pontuais.
+        \item \textbf{Ser motivado a persistir estudando:} O retorno visual sobre a evolução do estado de conhecimento ao longo do semestre visa reforçar a autoeficácia acadêmica na resolução de atividades e no fechamento das lacunas identificadas.
     \end{itemize}
 \end{enumerate}
 
 \subsubsection{Persona 2: Docente da UnB Vinculado ao CEDIS (Marcelo Andrade / Patrícia Silva)}
 \label{subsubsec:persona-2}
 
-A segunda persona, representada pelos arquétipos equivalentes de \textbf{Marcelo Andrade} e \textbf{Patrícia Silva}, personifica o usuário primário da camada de diagnóstico coletivo e apoio à decisão pedagógica do módulo Cognita: o professor universitário que produz materiais didáticos, ministra aulas apoiadas pelo Ecossistema CEDIS e busca aprimorar continuamente o aprendizado de suas turmas. A Figura~\ref{fig:persona-2} apresenta o artefato visual elaborado e validado para esse perfil.
+A segunda persona, representada pelos perfis equivalentes de \textbf{Marcelo Andrade} e \textbf{Patrícia Silva}, modela o usuário da camada de diagnóstico coletivo e apoio à decisão pedagógica do módulo distribuído Cognita: o professor universitário que produz materiais didáticos, ministra aulas apoiadas pelo Ecossistema CEDIS e monitora o aprendizado de suas turmas. A Figura~\ref{fig:persona-2} apresenta o artefato visual elaborado e validado para a Persona~2.
 
 \begin{figure}[htb]
 \caption{Artefato da Persona 2 (Docente da UnB vinculado ao CEDIS) na \textit{Lean Inception}}
@@ -189,36 +189,36 @@ A segunda persona, representada pelos arquétipos equivalentes de \textbf{Marcel
 \legend{Fonte: Elaborado pelos autores.}
 \end{figure}
 
-O exame pormenorizado dos quatro quadrantes da Figura~\ref{fig:persona-2} explicita as restrições operacionais da docência universitária em larga escala e fundamenta os requisitos analíticos e de usabilidade voltados ao professor:
+O exame dos quatro quadrantes da Figura~\ref{fig:persona-2} explicita as restrições operacionais da docência universitária em turmas com dezenas ou centenas de estudantes e fundamenta os requisitos analíticos e de usabilidade voltados ao professor:
 
 \begin{enumerate}
     \item \textbf{Perfil (Contexto profissional, carga docente e relação com tecnologia):}
     \begin{itemize}
-        \item \textbf{Professor(a) Adjunto(a) da UnB, preferencialmente associado(a) ao CEDIS:} Trata-se de um docente pesquisador que concilia atividades de ensino de graduação e pós-graduação, orientação de estudantes, extensão e gestão universitária, resultando em uma rotina altamente sobrecarregada (\textbf{muito atarefado/a}).
-        \item \textbf{Graduado(a) em Ciência da Computação, com Doutorado em Informática na Educação:} Possui formação técnica e pedagógica, compreendendo profundamente tanto a estrutura lógica dos conteúdos computacionais quanto os processos cognitivos de ensino-aprendizagem mediados por tecnologia.
-        \item \textbf{Leciona turmas grandes (60 a 100 alunos) em 3 turmas distintas por semestre:} Responsável por acompanhar entre 180 e 300 estudantes simultaneamente a cada período letivo, o docente enfrenta uma limitação de escala para diagnosticar manualmente o progresso individual ou perceber lacunas silenciosas antes da aplicação das provas formais, especialmente diante de estudantes reservados como os retratados na Persona~1.
-        \item \textbf{Acostumado(a) com o mundo digital, mas avesso(a) a ferramentas que exigem muita configuração técnica:} Embora utilize cotidianamente os produtos do Ecossistema CEDIS (Deck Manager, CEDIS Slides e Concept Studio), o docente não dispõe de tempo para parametrizar modelos complexos ou exportar e cruzar planilhas manualmente. Isso impõe que o Cognita opere de forma transparente e automatizada sobre os vínculos entre \textit{decks}, atividades e conceitos já cadastrados no fluxo normal de preparação de aula.
+        \item \textbf{Professor(a) Adjunto(a) da UnB, associado(a) ao CEDIS:} Trata-se de um docente pesquisador que concilia atividades de ensino de graduação e pós-graduação, orientação de estudantes, extensão e gestão universitária, resultando em uma carga horária sobrecarregada.
+        \item \textbf{Graduado(a) em Ciência da Computação, com Doutorado em Informática na Educação:} Possui formação técnica e pedagógica, compreendendo a estrutura lógica dos conteúdos computacionais e os processos cognitivos de ensino-aprendizagem mediados por tecnologia.
+        \item \textbf{Leciona turmas de 60 a 100 alunos em 3 turmas distintas por semestre:} Responsável por acompanhar entre 180 e 300 estudantes por período letivo, o docente enfrenta uma restrição de escala para diagnosticar o progresso individual ou identificar lacunas antes da aplicação das provas formais, diante de estudantes reservados como os retratados na Persona~1.
+        \item \textbf{Acostumado(a) com o mundo digital, mas avesso(a) a ferramentas que exigem configuração técnica extensa:} Embora utilize os produtos do Ecossistema CEDIS (Deck Manager, CEDIS Slides e Concept Studio), o docente não dispõe de tempo para parametrizar modelos estatísticos ou cruzar planilhas externas. Essa restrição impõe que o Cognita opere de forma automatizada sobre os vínculos entre \textit{decks}, atividades e conceitos já cadastrados na preparação de aula.
     \end{itemize}
 
     \item \textbf{Características Intrínsecas (Postura pedagógica e rigor analítico):}
     \begin{itemize}
-        \item \textbf{Se importa com o desempenho das suas turmas e passa horas planejando conteúdos e provas:} O docente demonstra elevado comprometimento com a qualidade didática, investindo tempo expressivo na curadoria de \textit{decks} interativos e na elaboração de avaliações coerentes com os objetivos de aprendizagem da disciplina.
-        \item \textbf{Metódico(a) e aberto(a) a inovações:} Busca sistematizar suas aulas em etapas estruturadas (como mapas conceituais e sequências didáticas) e adota proativamente novas tecnologias educacionais quando estas demonstram utilidade prática em sala de aula.
-        \item \textbf{Cético(a) com resultados sem comprovações:} Devido à sua formação científica em Computação e Informática na Educação, esse perfil rejeita métricas superficiais de vaidade (como mera contagem de acessos ou visualizações de slides) e desconfia de alertas opacos sem lastro empírico. Para conquistar a confiança dessa persona, o diagnóstico do Cognita precisa ser rastreável às interações reais nas atividades e fundamentado em uma modelagem consistente de \textit{Knowledge Tracing}.
+        \item \textbf{Se importa com o desempenho das suas turmas e passa horas planejando conteúdos e provas:} O docente dedica tempo à curadoria de \textit{decks} interativos e à elaboração de avaliações alinhadas aos objetivos de aprendizagem da disciplina.
+        \item \textbf{Metódico(a) e aberto(a) a inovações:} Sistematiza suas aulas em etapas estruturadas (como mapas conceituais e sequências didáticas) e adota tecnologias educacionais que demonstrem utilidade em sala de aula.
+        \item \textbf{Cético(a) com resultados sem comprovações:} Devido à sua formação científica em Computação e Informática na Educação, esse perfil rejeita indicadores superficiais (como contagem isolada de acessos ou visualizações de slides) e requer lastro empírico nos alertas apresentados. Para atender a essa exigência, o diagnóstico do Cognita deve ser rastreável às interações nas atividades e fundamentado em métricas de validação do modelo de \textit{Knowledge Tracing}.
     \end{itemize}
 
     \item \textbf{Necessidades (Demandas de suporte à decisão pedagógica):}
     \begin{itemize}
-        \item \textbf{Saber quais são as dificuldades da turma:} O docente necessita de uma visão consolidada e imediata que aponte, dentre todos os conceitos ministrados em um conjunto de \textit{decks} ou unidades curriculares, aqueles que apresentam o menor índice de absorção coletiva.
-        \item \textbf{Saber o porquê das dificuldades da turma:} Além de identificar o tópico problemático, o professor precisa compreender a origem estrutural da defasagem, isto é, distinguir se o baixo desempenho decorre da não absorção de um conceito pré-requisito anterior no mapa conceitual ou da complexidade intrínseca de um conceito recém-introduzido.
-        \item \textbf{Direcionar qual conteúdo deve se esforçar para aplicar aos alunos:} Com base em evidências diagnósticas precisas por turma, o docente busca otimizar seu escasso tempo de planejamento e de aula presencial, direcionando revisões focadas, exemplos adicionais ou novas atividades interativas especificamente para os conceitos críticos antes das avaliações somativas.
+        \item \textbf{Saber quais são as dificuldades da turma:} O docente necessita de uma visão consolidada que aponte, dentre todos os conceitos ministrados em um conjunto de \textit{decks} ou unidades curriculares, aqueles que apresentam o menor índice de absorção coletiva.
+        \item \textbf{Saber o porquê das dificuldades da turma:} O professor precisa identificar o tópico deficitário e compreender a origem da defasagem, distinguindo se o baixo desempenho decorre da não absorção de um conceito pré-requisito anterior no mapa conceitual ou da dificuldade nas questões de um conceito recém-introduzido.
+        \item \textbf{Direcionar qual conteúdo deve se esforçar para aplicar aos alunos:} Com base em evidências diagnósticas por turma, o docente busca otimizar o tempo de planejamento e de aula presencial, direcionando revisões focadas, exemplos adicionais ou novas atividades interativas para os conceitos críticos antes das avaliações somativas.
     \end{itemize}
 \end{enumerate}
 
 \subsubsection{Persona 3: Estudante Autônomo em Profissionalização (Ricardo Gomes / Letícia Carvalho)}
 \label{subsubsec:persona-3}
 
-A terceira persona, representada pelos perfis equivalentes de \textbf{Ricardo Gomes} e \textbf{Letícia Carvalho}, contempla um segmento estratégico que transcende as fronteiras da sala de aula formal: o estudante externo e autônomo que utiliza os recursos abertos do Ecossistema CEDIS (como \textit{decks} públicos, o Concept Studio e o Atlas do Conhecimento) com foco em capacitação contínua e inserção ou progressão no mercado de Tecnologia da Informação (TI). A Figura~\ref{fig:persona-3} ilustra o quadro consolidado e validado para essa persona.
+A terceira persona, representada pelos perfis equivalentes de \textbf{Ricardo Gomes} e \textbf{Letícia Carvalho}, contempla um segmento externo à sala de aula formal: o estudante autônomo que utiliza os recursos abertos do Ecossistema CEDIS (como \textit{decks} públicos, o Concept Studio e o Atlas do Conhecimento) com foco em capacitação e progressão profissional na área de Tecnologia da Informação (TI). A Figura~\ref{fig:persona-3} ilustra o quadro consolidado e validado para a Persona~3.
 
 \begin{figure}[htb]
 \caption{Artefato da Persona 3 (Estudante autônomo em profissionalização) na \textit{Lean Inception}}
@@ -228,42 +228,42 @@ A terceira persona, representada pelos perfis equivalentes de \textbf{Ricardo Go
 \legend{Fonte: Elaborado pelos autores.}
 \end{figure}
 
-O detalhamento dos quatro quadrantes da Figura~\ref{fig:persona-3} evidencia como as demandas de um aprendiz independente complementam os requisitos do módulo Cognita:
+O detalhamento dos quatro quadrantes da Figura~\ref{fig:persona-3} evidencia como as demandas de um aprendiz independente complementam os requisitos do módulo distribuído Cognita:
 
 \begin{enumerate}
     \item \textbf{Perfil (Contexto socioeconômico, formativo e disponibilidade):}
     \begin{itemize}
-        \item \textbf{Jovem profissional de TI com Ensino Médio completo, que trabalha na área:} Diferentemente da Persona~1, este usuário já atua operacionalmente no mercado de tecnologia sem estar matriculado em um curso superior formal. Sua formação técnica deu-se por vias práticas, cursos livres e documentação online.
-        \item \textbf{Busca conteúdos para se profissionalizar e dispõe de tempo livre considerável para estudos:} Por não possuir a grade horária rígida de uma graduação presencial e manter rotina pessoal flexível, dedica janelas regulares durante a semana para consumir materiais estruturados que elevem sua qualificação técnica.
-        \item \textbf{Familiarizado(a) com o mundo digital:} Apresenta fluência natural na navegação por plataformas web e ecossistemas digitais de aprendizagem.
+        \item \textbf{Jovem profissional de TI com Ensino Médio completo, que trabalha na área:} A Persona~3 representa um usuário que atua no mercado de tecnologia sem estar matriculado em um curso superior formal, tendo adquirido formação técnica por vias práticas, cursos livres e documentação online.
+        \item \textbf{Busca conteúdos para se profissionalizar e dispõe de tempo livre para estudos:} Por não possuir a grade horária rígida de uma graduação presencial e manter rotina pessoal flexível, dedica janelas regulares durante a semana para consumir materiais estruturados que ampliem sua qualificação técnica.
+        \item \textbf{Familiarizado(a) com o mundo digital:} Apresenta fluência na navegação por plataformas web e ecossistemas digitais de aprendizagem.
     \end{itemize}
 
     \item \textbf{Características Intrínsecas (Autonomia, pragmatismo e limitação metacognitiva):}
     \begin{itemize}
-        \item \textbf{Pragmático(a) e sempre voltado(a) ao mercado e à evolução na carreira:} Prioriza conhecimentos que possuam aplicabilidade clara em seu cotidiano de trabalho. Entretanto, o aprendizado puramente prático frequentemente oculta lacunas em fundamentos teóricos de computação e engenharia de software que limitam sua progressão para níveis técnicos mais complexos.
-        \item \textbf{Estuda de forma independente e é disciplinado(a) com sua rotina:} Mantém constância de estudo por conta própria e utiliza celular e computador com frequência, mas realiza toda a sua jornada sem o acompanhamento de um professor ou monitor para orientar seus passos.
-        \item \textbf{Sente dificuldade em se autoavaliar:} Na ausência de provas acadêmicas formais e de \textit{feedback} docente, esse perfil enfrenta forte incerteza metacognitiva, muitas vezes acreditando dominar um tópico por conseguir reproduzir um tutorial prático, ou sentindo-se inseguro sobre a solidez de sua base conceitual.
+        \item \textbf{Pragmático(a) e voltado(a) ao mercado e à evolução na carreira:} Prioriza conhecimentos que possuam aplicabilidade clara em seu cotidiano de trabalho. O aprendizado restrito à prática instrumental pode ocultar lacunas em fundamentos teóricos de computação e engenharia de software que limitam sua progressão técnica.
+        \item \textbf{Estuda de forma independente e é disciplinado(a) com sua rotina:} Mantém constância de estudo por conta própria e utiliza celular e computador com frequência, realizando sua jornada sem o acompanhamento de um professor ou monitor.
+        \item \textbf{Sente dificuldade em se autoavaliar:} Na ausência de provas acadêmicas formais e de \textit{feedback} docente, esse perfil enfrenta incerteza metacognitiva ao tentar aferir se domina os fundamentos conceituais subjacentes aos tutoriais práticos que reproduz.
     \end{itemize}
 
     \item \textbf{Necessidades (Objetivos de direcionamento e validação autônoma):}
     \begin{itemize}
-        \item \textbf{Receber direcionamento do que estudar, sem entrar em uma faculdade:} Necessita que o próprio ecossistema atue como um guia estruturado, indicando a sequência lógica de conceitos a serem reforçados sem depender de uma grade curricular universitária tradicional.
-        \item \textbf{Identificar quais conceitos precisa evoluir profissionalmente:} Precisa que o módulo Cognita indique quais fundamentos e pré-requisitos teóricos ainda estão defasados em sua formação prática, permitindo um estudo focado ao fechamento dessas lacunas.
-        \item \textbf{Validar se realmente dominou o que aprendeu:} Demanda um indicador objetivo e confiável, provido pelas estimativas de \textit{Knowledge Tracing} vinculadas ao seu histórico no CEDIS Learning Passport, que indique o seu nível de domínio dos conceitos estudados.
+        \item \textbf{Receber direcionamento do que estudar, sem entrar em uma faculdade:} Necessita que o próprio ecossistema atue como um guia estruturado, indicando a sequência lógica de conceitos a serem reforçados sem depender de uma grade curricular universitária.
+        \item \textbf{Identificar quais conceitos precisa evoluir profissionalmente:} Precisa que o módulo distribuído Cognita indique quais fundamentos e pré-requisitos teóricos ainda estão defasados em sua formação prática, permitindo um estudo focado ao fechamento dessas lacunas.
+        \item \textbf{Validar se realmente dominou o que aprendeu:} Demanda um indicador objetivo, provido pelas estimativas de \textit{Knowledge Tracing} vinculadas ao seu histórico no CEDIS Learning Passport, que indique o seu nível de domínio dos conceitos estudados.
     \end{itemize}
 \end{enumerate}
 
-Em conjunto, as três personas cobrem os fluxos de valor do Cognita. A \textbf{Persona~1} fundamenta os requisitos de diagnóstico rápido e de priorização para o estudante universitário com pouco tempo; a \textbf{Persona~2}, a agregação por turma e a rastreabilidade dos diagnósticos para o docente de turmas grandes; e a \textbf{Persona~3}, o uso do diagnóstico individual como ferramenta de autoavaliação para estudantes fora do ambiente acadêmico formal.
+Em conjunto, as três personas cobrem os fluxos de valor do Cognita. A \textbf{Persona~1} fundamenta os requisitos de diagnóstico rápido e de priorização para o estudante universitário com disponibilidade reduzida de tempo; a \textbf{Persona~2}, a agregação por turma e a rastreabilidade dos diagnósticos para o docente responsável por turmas de 60 a 100 alunos; e a \textbf{Persona~3}, o uso do diagnóstico individual como ferramenta de autoavaliação para estudantes fora do ambiente acadêmico formal.
 
 \subsection{Jornadas do Usuário}
 \label{subsec:jornadas-usuario}
 
-Uma vez estabelecidas e validadas as três personas do projeto, conduziu-se a atividade de mapeamento das \textbf{Jornadas do Usuário} da \textit{Lean Inception} \cite{caroli_lean_2018}. O objetivo desse artefato é descrever a sequência cronológica de etapas que cada persona percorre desde o contexto inicial de uso do Ecossistema CEDIS e a emergência de sua dor informacional até o atingimento de seu objetivo pedagógico ou profissional, explicitando os pontos de contato (\textit{touchpoints}) em que o módulo Cognita intervém para gerar valor.
+Estabelecidas e validadas as três personas do projeto, conduziu-se a atividade de mapeamento das \textbf{Jornadas do Usuário} da \textit{Lean Inception} \cite{caroli_lean_2018}. O objetivo desse artefato é descrever a sequência cronológica de etapas que cada persona percorre entre o contexto inicial de uso do Ecossistema CEDIS e o atingimento de seu objetivo pedagógico ou profissional, explicitando os pontos de contato (\textit{touchpoints}) em que o módulo distribuído Cognita intervém para gerar valor.
 
 \subsubsection{Jornada da Persona 1: Estudante de Engenharia de Software (João Guilherme / Marina Silva)}
 \label{subsubsec:jornada-persona-1}
 
-A jornada da primeira persona retrata o percurso do estudante de graduação da UnB em uma disciplina presencial apoiada pelos produtos do Ecossistema CEDIS, evidenciando a transição entre a dúvida silenciosa em sala de aula e o estudo direcionado extraclasse. A Figura~\ref{fig:jornada-persona-1} apresenta os oito passos que compõem esse fluxo.
+A jornada da Persona~1 retrata o percurso do estudante de graduação da UnB em uma disciplina presencial apoiada pelos produtos do Ecossistema CEDIS, evidenciando a transição entre a dúvida não expressa em sala de aula e o estudo direcionado extraclasse. A Figura~\ref{fig:jornada-persona-1} apresenta os oito passos que compõem a jornada da Persona~1.
 
 \begin{figure}[htb]
 \caption{Artefato da Jornada da Persona 1 (Estudante de Engenharia de Software) na \textit{Lean Inception}}
@@ -279,19 +279,19 @@ O desdobramento sequencial da Figura~\ref{fig:jornada-persona-1} compreende as s
     \item \textbf{Inserção no contexto acadêmico:} O estudante matricula-se e participa de uma turma de graduação na UnB cujo docente adota o Ecossistema CEDIS como infraestrutura de apoio didático;
     \item \textbf{Apresentação da plataforma:} No início do período letivo, o docente apresenta aos estudantes o funcionamento integrado dos produtos do ecossistema para acompanhamento das aulas e realização de exercícios;
     \item \textbf{Interação síncrona em sala de aula:} Durante a exposição teórica, o estudante acompanha os slides pelo próprio celular ou computador no \textbf{CEDIS Slides} e submete respostas às atividades interativas propostas pelo professor (gerando eventos de telemetria e registros de resposta vinculados aos conceitos via \textit{QuestionActivityMap});
-    \item \textbf{Emergência do ponto de dor silencioso:} O estudante erra determinadas questões das atividades, mas, por seu perfil reservado em sala de aula, não interrompe o professor para tirar dúvidas e encerra a aula sem saber exatamente qual conceito fundamental deixou de compreender;
+    \item \textbf{Emergência do ponto de dor silencioso:} O estudante erra determinadas questões das atividades, mas, por seu perfil reservado em sala de aula, não interrompe o professor para tirar dúvidas e encerra a aula sem identificar qual conceito fundamental deixou de compreender;
     \item \textbf{Habilitação de identidade persistente e prática individual:} Para acompanhar seu histórico longitudinal de aprendizagem sob controle próprio e em conformidade com a LGPD, o estudante cria seu passaporte no \textbf{CEDIS Learning Passport} e, a partir dele, responde aos questionários individuais sobre os conceitos da aula (estabelecendo a reconciliação via \textit{LearningAnalyticsIngestLink});
-    \item \textbf{Diagnóstico individual no Módulo Cognita (Ponto de contato central):} Ao iniciar sua sessão de estudos, o estudante acessa o diagnóstico processado pelo \textbf{Módulo Cognita} e visualiza com clareza a separação entre os conceitos que já domina e aqueles nos quais ainda apresenta baixa estimativa de domínio, calculada a partir das respostas registradas desde a criação do passaporte;
-    \item \textbf{Estudo direcionado no ecossistema:} Guiado pela recomendação prioritária do Cognita, que reduz a indecisão sobre o que estudar em sua rotina corrida, o estudante navega diretamente para os conceitos vulneráveis no \textbf{Atlas do Conhecimento} e revisa os materiais didáticos correspondentes;
+    \item \textbf{Diagnóstico individual no Módulo Distribuído Cognita (Ponto de contato central):} Ao iniciar sua sessão de estudos, o estudante acessa o diagnóstico processado pelo \textbf{Módulo Distribuído Cognita} no Atlas do Conhecimento e visualiza a separação entre os conceitos que já domina e aqueles nos quais ainda apresenta baixa estimativa de domínio, calculada a partir das respostas registradas após a criação do passaporte;
+    \item \textbf{Estudo direcionado no ecossistema:} Guiado pela recomendação prioritária do Cognita, que reduz a indecisão sobre o que estudar, o estudante navega para os conceitos vulneráveis no \textbf{Atlas do Conhecimento} e revisa os materiais didáticos correspondentes;
     \item \textbf{Validação de progresso e reforço motivacional:} Após a revisão, o estudante resolve novas questões associadas aos conceitos estudados e observa a elevação de seu indicador de domínio no Cognita, consolidando sua confiança no aprendizado.
 \end{enumerate}
 
-Caso o estudante já possua passaporte antes da aula, suas respostas às atividades em sala de aula (passo 3) também são consideradas pelo Cognita. Por serem realizadas em formato de jogo entre os estudantes, essas atividades fornecem uma evidência menos confiável do que os questionários individuais, o que é refletido no modelo por meio de parâmetros de chute e descuido próprios para essa origem (Seção~\ref{subsubsec:oe4}).
+Caso o estudante já possua passaporte antes da aula, suas respostas às atividades em sala de aula (passo 3) são consideradas pelo Cognita. Por serem realizadas em formato competitivo entre os estudantes, as atividades em sala de aula fornecem uma evidência menos confiável do que os questionários individuais, o que é refletido no modelo por meio de parâmetros de chute e descuido próprios para a origem de sala de aula (Seção~\ref{subsubsec:oe4}).
 
 \subsubsection{Jornada da Persona 2: Docente da UnB Vinculado ao CEDIS (Marcelo Andrade / Patrícia Silva)}
 \label{subsubsec:jornada-persona-2}
 
-A jornada da segunda persona modela o ciclo de trabalho pedagógico do professor universitário responsável por turmas numerosas, demonstrando como o módulo Cognita preenche a lacuna entre a coleta contínua de respostas em sala e o replanejamento didático fundamentado em evidências. A Figura~\ref{fig:jornada-persona-2} ilustra os seis passos desse fluxo.
+A jornada da Persona~2 modela o ciclo de trabalho pedagógico do professor universitário responsável por turmas de 60 a 100 estudantes, demonstrando como o módulo distribuído Cognita preenche a lacuna entre a coleta contínua de respostas em sala e o replanejamento didático fundamentado em evidências. A Figura~\ref{fig:jornada-persona-2} ilustra os seis passos dessa jornada docente.
 
 \begin{figure}[htb]
 \caption{Artefato da Jornada da Persona 2 (Docente da UnB vinculado ao CEDIS) na \textit{Lean Inception}}
@@ -306,8 +306,8 @@ As seis etapas representadas na Figura~\ref{fig:jornada-persona-2} articulam-se 
 \begin{enumerate}
     \item \textbf{Estruturação semântica e publicação do material:} No preparo da disciplina, o docente estrutura e organiza os mapas conceituais e o banco de questões no \textbf{Concept Studio + Questionários} e publica o \textit{deck} correspondente da aula no \textbf{CEDIS Deck Manager};
     \item \textbf{Mediação em sala e coleta de respostas:} O professor ministra a aula expositiva utilizando o \textbf{CEDIS Slides} para sua turma (de 60 a 100 estudantes) e aplica as atividades interativas ao longo da apresentação;
-    \item \textbf{Limitação das métricas puramente descritivas (Ponto de dor):} Ao encerrar o encontro e iniciar o preparo da próxima aula, o docente dispõe apenas de taxas gerais de participação, submissão e distribuição bruta de respostas, sem conseguir identificar com precisão quais conceitos subjacentes a turma efetivamente deixou de assimilar;
-    \item \textbf{Consulta ao diagnóstico coletivo no Módulo Cognita (Ponto de contato central):} O professor acessa o painel do \textbf{Módulo Cognita} integrado ao \textbf{CEDIS Learning Analytics} e visualiza, sem necessidade de configurações técnicas adicionais, o ranqueamento dos conceitos com menor índice de absorção pela turma;
+    \item \textbf{Limitação das métricas descritivas (Ponto de dor):} Ao encerrar o encontro e iniciar o preparo da próxima aula, o docente dispõe apenas de taxas gerais de participação, submissão e distribuição bruta de respostas, sem conseguir identificar quais conceitos subjacentes a turma deixou de assimilar;
+    \item \textbf{Consulta ao diagnóstico coletivo no Módulo Distribuído Cognita (Ponto de contato central):} O professor acessa o painel do \textbf{Módulo Distribuído Cognita} integrado ao \textbf{CEDIS Learning Analytics} e visualiza, sem necessidade de configurações técnicas adicionais, o ranqueamento dos conceitos com menor índice de absorção pela turma;
     \item \textbf{Análise das possíveis origens das dificuldades da turma:} A partir das evidências consolidadas pelo modelo de \textit{Knowledge Tracing} do Cognita, o docente analisa se o gargalo coletivo reside no tópico recém-introduzido em aula ou na defasagem acumulada em um conceito pré-requisito anterior;
     \item \textbf{Intervenção pedagógica direcionada:} Com base nas evidências sobre as lacunas da turma, o professor direciona o início da aula seguinte para reforçar os conceitos críticos apontados pelo Cognita e acompanha a evolução subsequente dos indicadores de absorção coletiva.
 \end{enumerate}
@@ -315,7 +315,7 @@ As seis etapas representadas na Figura~\ref{fig:jornada-persona-2} articulam-se 
 \subsubsection{Jornada da Persona 3: Estudante Autônomo em Profissionalização (Ricardo Gomes / Letícia Carvalho)}
 \label{subsubsec:jornada-persona-3}
 
-A jornada da terceira persona descreve o percurso de aprendizagem autodirigida de um profissional de TI que recorre ao Ecossistema CEDIS para suprir demandas reais do mercado de trabalho sem estar inserido em uma turma universitária formal. A Figura~\ref{fig:jornada-persona-3} apresenta as nove etapas mapeadas para esse cenário.
+A jornada da Persona~3 descreve o percurso de aprendizagem autodirigida de um profissional de TI que recorre ao Ecossistema CEDIS para suprir demandas do mercado de trabalho sem estar inserido em uma turma universitária formal. A Figura~\ref{fig:jornada-persona-3} apresenta as nove etapas mapeadas para a jornada de aprendizagem autônoma.
 
 \begin{figure}[htb]
 \caption{Artefato da Jornada da Persona 3 (Estudante autônomo em profissionalização) na \textit{Lean Inception}}
@@ -329,22 +329,22 @@ O fluxo detalhado na Figura~\ref{fig:jornada-persona-3} evidencia o papel do Cog
 
 \begin{enumerate}
     \item \textbf{Atuação no mercado de trabalho:} O usuário encontra-se no exercício regular de suas atividades profissionais na área de tecnologia;
-    \item \textbf{Gatilho de demanda profissional:} Surge no ambiente de trabalho uma necessidade concreta de qualificação, como a demanda de sua liderança por profissionais com domínio em qualidade de software;
+    \item \textbf{Gatilho de demanda profissional:} Surge no ambiente de trabalho uma necessidade de qualificação, como a demanda de sua liderança por profissionais com domínio em qualidade de software;
     \item \textbf{Descoberta de conteúdo aberto no ecossistema:} Ao final do expediente, buscando materiais técnicos de referência para estudo independente, o profissional localiza um \textit{deck} público no \textbf{CEDIS Slides} voltado ao tema desejado;
     \item \textbf{Adesão ao passaporte de aprendizagem:} Reconhecendo o valor do ecossistema para sua evolução profissional, cria seu passaporte no \textbf{CEDIS Learning Passport} a fim de manter o registro persistente de sua trajetória de estudos;
     \item \textbf{Exploração autônoma e prática:} Utilizando seu tempo livre semanal, navega pelos mapas conceituais do \textbf{Atlas do Conhecimento} e pelos \textit{decks} públicos, respondendo às atividades dos \textit{decks} e aos questionários do \textbf{Concept Studio + Questionários} sobre os temas que deseja dominar;
-    \item \textbf{Barreira na autoavaliação conceitual (Ponto de dor):} Ao deparar-se com questões teóricas mais profundas, comete erros e, por estudar de forma independente sem o suporte de um professor ou orientador acadêmico, não consegue diagnosticar sozinho qual conceito de base está faltando em sua formação prática;
-    \item \textbf{Diagnóstico de lacunas no Módulo Cognita (Ponto de contato central):} O estudante consulta o \textbf{Módulo Cognita} para identificar objetivamente quais conceitos fundamentais ainda não domina, distinguindo com nitidez o conhecimento prático já consolidado das lacunas teóricas ocultas;
-    \item \textbf{Estudo orientado pelo Cognita:} Utiliza a recomendação do Cognita como um guia de estudos, na ausência de uma grade curricular, dirigindo-se diretamente aos materiais dos conceitos pré-requisitos indicados no \textbf{Atlas do Conhecimento};
-    \item \textbf{Consolidação e validação autônoma de domínio:} Após o estudo focado, pratica novamente as atividades vinculadas aos conceitos revisados e valida, por meio da atualização do indicador de domínio no Cognita, que efetivamente assimilou a base teórica necessária para progredir em sua carreira.
+    \item \textbf{Barreira na autoavaliação conceitual (Ponto de dor):} Ao deparar-se com questões teóricas de maior complexidade, comete erros e, por estudar de forma independente sem o suporte de um professor ou orientador acadêmico, não consegue diagnosticar sozinho qual conceito de base está faltando em sua formação prática;
+    \item \textbf{Diagnóstico de lacunas no Módulo Distribuído Cognita (Ponto de contato central):} O estudante consulta o \textbf{Módulo Distribuído Cognita} no Atlas do Conhecimento para identificar quais conceitos fundamentais ainda não domina, distinguindo o conhecimento prático consolidado das lacunas teóricas ocultas;
+    \item \textbf{Estudo orientado pelo Cognita:} Utiliza a recomendação do Cognita como um guia de estudos, na ausência de uma grade curricular, dirigindo-se aos materiais dos conceitos pré-requisitos indicados no \textbf{Atlas do Conhecimento};
+    \item \textbf{Consolidação e validação autônoma de domínio:} Após o estudo focado, pratica as atividades vinculadas aos conceitos revisados e valida, por meio da atualização do indicador de domínio no Cognita, que assimilou a base teórica necessária para progredir em sua carreira.
 \end{enumerate}
 
 \section{Requisitos}
 \label{sec:requisitos}
 
-A especificação dos requisitos do módulo Cognita decorreu diretamente dos artefatos produzidos na Seção~\ref{sec:visao-produto}, em especial das jornadas de usuário descritas na Seção~\ref{subsec:jornadas-usuario}, que evidenciaram os pontos de contato nos quais o módulo deve intervir. A partir desse mapeamento, conduziu-se a atividade de \textit{Brainstorming} de Funcionalidades da \textit{Lean Inception} \cite{caroli_lean_2018}, cujo objetivo é traduzir as necessidades e os pontos de dor das personas em funcionalidades candidatas. A atividade foi conduzida de modo a contemplar o fluxo completo das jornadas dos usuários, resultando no conjunto de requisitos funcionais do módulo.
+A especificação dos requisitos do módulo distribuído Cognita decorreu dos artefatos produzidos na Seção~\ref{sec:visao-produto}, em especial das jornadas de usuário descritas na Seção~\ref{subsec:jornadas-usuario}, que evidenciaram os pontos de contato nos quais o módulo deve intervir. A partir do mapeamento das jornadas, conduziu-se a atividade de \textit{Brainstorming} de Funcionalidades da \textit{Lean Inception} \cite{caroli_lean_2018}, cujo objetivo é traduzir as necessidades e os pontos de dor das personas em funcionalidades candidatas. A atividade foi conduzida de modo a contemplar o fluxo completo das jornadas dos usuários, resultando no conjunto de requisitos funcionais do módulo.
 
-Os requisitos resultantes foram submetidos, em seguida, à atividade de Revisão Técnica, de Negócio e de UX da \textit{Lean Inception} (Seção~\ref{subsubsec:lean-inception}), com a participação de Sérgio Freitas, responsável pelo Ecossistema CEDIS e cliente do projeto. Nessa atividade, cada requisito é avaliado quanto a quatro atributos: a dificuldade de aplicabilidade, o esforço de implementação, o valor agregado ao produto e a contribuição para a experiência do usuário. A Figura~\ref{fig:requisitos-priorizacao} apresenta o artefato resultante, no qual cada cartão representa um requisito: a cor indica a dificuldade de aplicabilidade, e as quantidades de símbolos \textit{E}, \$ e $\heartsuit$ indicam, respectivamente, as pontuações de esforço, de valor agregado e de experiência do usuário. Os atributos de cada requisito são detalhados na Tabela~\ref{tab:atributos-requisitos}.
+Os requisitos resultantes foram submetidos, em seguida, à atividade de Revisão Técnica, de Negócio e de UX da \textit{Lean Inception} (Seção~\ref{subsubsec:lean-inception}), com a participação de Sergio Freitas, responsável pelo Ecossistema CEDIS e cliente do projeto. Nessa atividade, cada requisito é avaliado quanto a quatro atributos: a dificuldade de aplicabilidade, o esforço de implementação, o valor agregado ao produto e a contribuição para a experiência do usuário. A Figura~\ref{fig:requisitos-priorizacao} apresenta o artefato resultante, no qual cada cartão representa um requisito: a cor indica a dificuldade de aplicabilidade, e as quantidades de símbolos \textit{E}, \$ e $\heartsuit$ indicam as pontuações de esforço, de valor agregado e de experiência do usuário. Os atributos de cada requisito são detalhados na Tabela~\ref{tab:atributos-requisitos}.
 
 \begin{figure}[H]
 \caption{Artefato da atividade de Revisão Técnica, de Negócio e de UX na \textit{Lean Inception}}
@@ -357,7 +357,7 @@ Os requisitos resultantes foram submetidos, em seguida, à atividade de Revisão
 Os atributos avaliados e os significados de seus possíveis valores são os seguintes:
 
 \begin{itemize}
-    \item \textbf{Dificuldade de aplicabilidade (cor):} indica o quão difícil é, para os desenvolvedores, aplicar o requisito, considerando o entendimento do requisito e a facilidade de implementá-lo:
+    \item \textbf{Dificuldade de aplicabilidade (cor):} indica o grau de dificuldade técnica, para os desenvolvedores, na aplicação do requisito, considerando o entendimento da regra e a complexidade de implementação:
     \begin{itemize}
         \item \textit{Fácil} (verde): requisito bem compreendido e de implementação direta;
         \item \textit{Média} (amarelo): requisito com alguma complexidade ou incerteza de implementação;
@@ -383,7 +383,7 @@ Os atributos avaliados e os significados de seus possíveis valores são os segu
     \end{itemize}
 \end{itemize}
 
-A dificuldade de aplicabilidade, o esforço e a contribuição para a experiência do usuário foram definidos em conjunto pelos autores e desenvolvedores do projeto, com base no entendimento de cada requisito, na facilidade de implementá-lo e no seu impacto sobre a interação dos usuários, na terceira sessão da \textit{Lean Inception} (Tabela~\ref{tab:sessoes-lean-inception}), e posteriormente validados por Sérgio Freitas na sexta sessão. Já o valor agregado ao produto foi definido diretamente por Sérgio Freitas, na quarta sessão, por meio de um formulário submetido com todos os requisitos, no qual as pontuações eram escolhidas com base na descrição de cada requisito. O resultado desse formulário está disponível no Apêndice~\ref{ap:materiais}.
+A dificuldade de aplicabilidade, o esforço e a contribuição para a experiência do usuário foram definidos em conjunto pelos autores e desenvolvedores do projeto, com base no entendimento de cada requisito, na facilidade de implementá-lo e no seu impacto sobre a interação dos usuários, na terceira sessão da \textit{Lean Inception} (Tabela~\ref{tab:sessoes-lean-inception}), e validados por Sergio Freitas na sexta sessão. O valor agregado ao produto foi definido por Sergio Freitas, na quarta sessão, por meio de um formulário submetido com todos os requisitos, no qual as pontuações eram escolhidas com base na descrição de cada requisito. O resultado desse formulário está disponível no Anexo~\ref{an:formulario-requisitos}.
 
 {\small
 \begin{longtable}{>{\raggedright\arraybackslash}p{6.0cm}>{\raggedright\arraybackslash}p{2.2cm}>{\centering\arraybackslash}p{1.5cm}>{\centering\arraybackslash}p{2.0cm}>{\centering\arraybackslash}p{1.0cm}}
@@ -460,9 +460,9 @@ Controle de acesso às consultas do Analytics & Difícil & 1 & 2 & 2 \\
 \subsection{Temas, Épicos e Requisitos Funcionais}
 \label{subsec:requisitos-funcionais}
 
-Concluída a Revisão Técnica, de Negócio e de UX, os requisitos foram detalhados pelos próprios desenvolvedores, com base no entendimento do produto consolidado ao longo de toda a \textit{Lean Inception}. O detalhamento seguiu uma estrutura hierárquica de três níveis: os \textbf{temas}, que agrupam as grandes áreas de valor do produto; os \textbf{épicos}, que decompõem cada tema em objetivos funcionais coesos; e as \textbf{histórias de usuário}, que descrevem cada requisito no formato ``O <usuário> deverá <ação>, para que <benefício>''.
+Concluída a Revisão Técnica, de Negócio e de UX, os requisitos foram detalhados pelos próprios desenvolvedores, com base no entendimento do produto consolidado ao longo da \textit{Lean Inception}. O detalhamento seguiu uma estrutura hierárquica de três níveis: os \textbf{temas}, que agrupam as macroáreas de valor do produto; os \textbf{épicos}, que decompõem cada tema em objetivos funcionais coesos; e as \textbf{histórias de usuário}, que descrevem cada requisito no formato ``O <usuário> deverá <ação>, para que <benefício>''.
 
-Concluído o detalhamento, Sérgio Freitas validou os requisitos na sexta sessão, avaliando se contemplavam o que era esperado e se não havia ambiguidade em sua própria interpretação. A versão validada pode ser consultada na Tabela~\ref{tab:temas}, que apresenta o tema do Cognita, na Tabela~\ref{tab:epicos}, que apresenta os épicos associados a esse tema, e na Tabela~\ref{tab:requisitos-funcionais}, que apresenta os requisitos funcionais, cada um associado ao épico ao qual pertence.
+Concluído o detalhamento, Sergio Freitas validou os requisitos na sexta sessão, avaliando se contemplavam o que era esperado e se não havia ambiguidade em sua interpretação. A versão validada pode ser consultada na Tabela~\ref{tab:temas}, que apresenta o tema do Cognita, na Tabela~\ref{tab:epicos}, que apresenta os épicos associados ao tema TM01, e na Tabela~\ref{tab:requisitos-funcionais}, que apresenta os requisitos funcionais, cada um associado ao épico ao qual pertence.
 
 % Futuramente: temas definidos na Lean Inception.
 \begin{table}[H]
@@ -473,7 +473,7 @@ Concluído o detalhamento, Sérgio Freitas validou os requisitos na sexta sessã
 \hline
 \textbf{Código} & \textbf{Título} & \textbf{Descrição} \\
 \hline
-TM01 & Módulo Cognita & Módulo de estimativa do domínio de conceitos incorporado ao Ecossistema CEDIS, que estima o domínio de conceitos dos estudantes e entrega diagnósticos acionáveis a eles e aos docentes. \\
+TM01 & Módulo Distribuído Cognita & Módulo distribuído de estimativa do domínio de conceitos incorporado aos produtos do Ecossistema CEDIS, que estima o domínio de conceitos dos estudantes e entrega diagnósticos acionáveis a eles e aos docentes. \\
 \hline
 \end{tabularx}
 \legend{Fonte: Elaborado pelos autores.}
@@ -536,7 +536,7 @@ EP07 & TM01 & Privacidade e controle de acesso & O usuário deverá ter os seus 
 \hline
 \multicolumn{4}{l}{Fonte: Elaborado pelos autores.} \\
 \endlastfoot
-RF01 & EP01 & Treinamento inicial do modelo KT & O sistema deverá treinar inicialmente um modelo de \textit{Knowledge Tracing} do tipo \textit{Bayesian Knowledge Tracing} (BKT), com parâmetros estimados por conceito a partir dos dados do ecossistema, para que seja possível estimar o domínio conceitual dos estudantes. \\
+RF01 & EP01 & Treinamento inicial do modelo KT & O sistema deverá treinar um modelo inicial de \textit{Knowledge Tracing} do tipo \textit{Bayesian Knowledge Tracing} (BKT), com parâmetros estimados por conceito a partir dos dados do ecossistema, para que seja possível estimar o domínio conceitual dos estudantes. \\
 \hline
 RF02 & EP01 & Retreinamento contínuo do modelo & O sistema deverá retreinar continuamente o modelo preditivo com os novos dados recebidos, para que as estimativas se mantenham precisas. \\
 \hline
@@ -560,7 +560,7 @@ RF11 & EP04 & Proporção de estudantes com domínio & O professor deverá visua
 \hline
 RF12 & EP04 & Identificação de conceitos com baixa absorção & O professor deverá identificar, no Analytics e no Concept Studio, os conceitos de um curso com baixa absorção pelos estudantes, para que possa direcionar ações de reforço. \\
 \hline
-RF13 & EP04 & Listagem de conceitos por nível de absorção & O professor deverá visualizar, no Analytics, os conceitos de um curso ordenados do menor ao maior nível de absorção, para que identifique rapidamente os conceitos mais críticos. \\
+RF13 & EP04 & Listagem de conceitos por nível de absorção & O professor deverá visualizar, no Analytics, os conceitos de um curso ordenados do menor ao maior nível de absorção, para que identifique os conceitos mais críticos. \\
 \hline
 RF14 & EP04 & Comparativo entre relações conceituais & O professor deverá visualizar comparativos entre as relações conceituais inferidas por um modelo de \textit{Deep Knowledge Tracing} (DKT) e o mapeamento manual feito no Concept Studio, para que possa validar e aprimorar o mapa conceitual do curso. \\
 \hline
@@ -599,10 +599,10 @@ Os requisitos não funcionais do Cognita foram organizados segundo o modelo URPS
     \item \textbf{Confiabilidade (\textit{Reliability}):} requisitos relacionados à disponibilidade, à tolerância a falhas e à precisão dos resultados produzidos;
     \item \textbf{Desempenho (\textit{Performance}):} requisitos relacionados ao tempo de resposta, à capacidade de processamento e ao uso de recursos;
     \item \textbf{Suportabilidade (\textit{Supportability}):} requisitos relacionados à manutenção, à testabilidade e à configuração do módulo;
-    \item \textbf{Restrições de projeto, de implementação, de interface e físicas (+):} limitações impostas, respectivamente, às decisões de projeto, às tecnologias e aos padrões de implementação, à integração com outros sistemas e ao ambiente físico de execução.
+    \item \textbf{Restrições de projeto, de implementação, de interface e físicas (+):} limitações impostas às decisões de projeto, às tecnologias e aos padrões de implementação, à integração com outros sistemas e ao ambiente físico de execução.
 \end{itemize}
 
-Os requisitos não funcionais foram construídos primeiramente por introspecção dos desenvolvedores, com base no entendimento do produto adquirido ao longo do projeto. Em seguida, Sérgio Freitas os validou na sexta sessão, avaliando se contemplavam o módulo. Para que fossem verificáveis, cada requisito foi definido com uma métrica objetiva. Como o Cognita é um módulo de software executado na infraestrutura do próprio ecossistema, não foram identificadas restrições físicas nem de interface. A versão validada pode ser consultada na Tabela~\ref{tab:requisitos-nao-funcionais}, que os agrupa por categoria do modelo.
+Os requisitos não funcionais foram elaborados pelos desenvolvedores por introspecção, com base no entendimento do produto adquirido ao longo do projeto. Em seguida, Sergio Freitas os validou na sexta sessão, avaliando se contemplavam o módulo. Para que fossem verificáveis, cada requisito foi definido com uma métrica objetiva. Como o Cognita é um módulo de software executado na infraestrutura do próprio ecossistema, não foram identificadas restrições físicas nem de interface. A versão validada pode ser consultada na Tabela~\ref{tab:requisitos-nao-funcionais}, que os agrupa por categoria do modelo.
 
 {\small
 \begin{longtable}{>{\raggedright\arraybackslash}p{2.0cm}>{\raggedright\arraybackslash}p{11.8cm}}
@@ -676,7 +676,7 @@ RNF17 & 100\% das requisições entre o Cognita e os demais produtos do ecossist
 \subsection{MVP e Incrementos}
 \label{subsec:mvp-incrementos}
 
-A definição do MVP decorreu da atividade de Ondas (Sequenciador) da \textit{Lean Inception} \cite{caroli_lean_2018}, na qual os requisitos avaliados na etapa anterior são organizados em ondas incrementais de entrega, considerando seus atributos e suas dependências técnicas. Nessa atividade, o marco do MVP delimita a menor entrega capaz de oferecer o valor central do produto: os requisitos posicionados antes desse marco compõem a primeira entrega do Cognita, enquanto os posicionados após ele constituem os incrementos. As Figuras~\ref{fig:ondas-mvp-1} a~\ref{fig:ondas-mvp-3} apresentam o sequenciador resultante.
+A definição do MVP decorreu da atividade de Ondas (Sequenciador) da \textit{Lean Inception} \cite{caroli_lean_2018}, na qual os requisitos avaliados na etapa anterior são organizados em ondas incrementais de entrega, considerando seus atributos e suas dependências técnicas. Nessa atividade, o marco do MVP delimita a menor entrega capaz de oferecer o valor central do produto: os requisitos posicionados nas ondas anteriores ao marco do MVP compõem a primeira entrega do Cognita, enquanto os posicionados nas ondas posteriores ao marco constituem os incrementos. As Figuras~\ref{fig:ondas-mvp-1} a~\ref{fig:ondas-mvp-3} apresentam o sequenciador resultante.
 
 \begin{figure}[H]
 \caption{Sequenciador do Cognita (ondas 1 a 3)}
@@ -778,30 +778,30 @@ Após o marco do MVP, foram posicionados os requisitos classificados como increm
     \end{itemize}
 \end{itemize}
 
-Destaca-se que, embora alguns requisitos utilizem resultados de requisitos posicionados em ondas posteriores, essa ordenação não viola a regra de dependências. O RF12 (identificação de conceitos com baixa absorção) e o RF13 (listagem de conceitos por nível de absorção) dependem da proporção de estudantes com domínio em cada conceito, mas o cálculo dessa proporção faz parte da implementação do próprio RF12; o RF11, posicionado na sétima onda, corresponde apenas à exibição dessa proporção ao docente. De forma análoga, o RF02 (retreinamento contínuo) calcula, a cada ciclo, as métricas necessárias ao \textit{Quality Gate}, enquanto o RF05, posicionado na sexta onda, corresponde ao registro histórico dessas métricas para consulta e comparação ao longo do tempo.
+Embora alguns requisitos utilizem resultados de requisitos posicionados em ondas posteriores, a ordenação apresentada não viola a regra de dependências. O RF12 (identificação de conceitos com baixa absorção) e o RF13 (listagem de conceitos por nível de absorção) dependem da proporção de estudantes com domínio em cada conceito, mas o cálculo dessa proporção faz parte da implementação do próprio RF12; o RF11, posicionado na sétima onda, corresponde apenas à exibição dessa proporção ao docente. De forma análoga, o RF02 (retreinamento contínuo) calcula, a cada ciclo, as métricas necessárias ao \textit{Quality Gate}, enquanto o RF05, posicionado na sexta onda, corresponde ao registro histórico dessas métricas para consulta e comparação ao longo do tempo.
 
 \subsection{Canvas MVP}
 \label{subsec:mvp-canvas}
 
-Após a validação do Sequenciador pelo cliente, os autores construíram o \textbf{Canvas MVP} (\textit{Minimum Viable Product Canvas}) do módulo Cognita, como etapa de fechamento da \textit{Lean Inception} \cite{caroli_lean_2018}. Esse artefato sintetiza, em sete blocos, a estratégia de validação da primeira entrega do produto, relacionando as personas e as jornadas à proposta de valor, às funcionalidades do MVP, ao cronograma, aos resultados esperados e às métricas de validação. A Figura~\ref{fig:mvp-canvas} apresenta o Canvas MVP do projeto.
+Após a validação do Sequenciador pelo cliente, os autores construíram o \textbf{Canvas MVP} (\textit{Minimum Viable Product Canvas}) do módulo distribuído Cognita, como etapa de fechamento da \textit{Lean Inception} \cite{caroli_lean_2018}. O Canvas MVP sintetiza, em sete blocos, a estratégia de validação da primeira entrega do produto, relacionando as personas e as jornadas à proposta de valor, às funcionalidades do MVP, ao cronograma, aos resultados esperados e às métricas de validação. A Figura~\ref{fig:mvp-canvas} apresenta o Canvas MVP do projeto.
 
 \begin{figure}[htb]
-\caption{Artefato do Canvas MVP do módulo Cognita na \textit{Lean Inception}}
+\caption{Artefato do Canvas MVP do módulo distribuído Cognita na \textit{Lean Inception}}
 \label{fig:mvp-canvas}
 \centering
 \includegraphics[width=\textwidth]{figuras/canvasMVP.png}
 \legend{Fonte: Elaborado pelos autores.}
 \end{figure}
 
-A estruturação dos sete quadrantes da Figura~\ref{fig:mvp-canvas} amarra de forma coesa as decisões de produto e de engenharia adotadas para o Cognita:
+A estruturação dos sete quadrantes da Figura~\ref{fig:mvp-canvas} articula as decisões de produto e de engenharia adotadas para o Cognita:
 
 \begin{enumerate}
-    \item \textbf{Proposta do MVP (Núcleo central de valor):} Define a essência da entrega mínima viável como a disponibilização de um módulo de \textit{Knowledge Tracing} nativamente integrado ao Ecossistema CEDIS, capaz de diagnosticar individualmente para o estudante os conceitos que ele ainda não domina e sinalizar para o professor os conteúdos com menor índice de absorção pela turma.
+    \item \textbf{Proposta do MVP (Núcleo central de valor):} Define a essência da entrega mínima viável como a disponibilização de um módulo de \textit{Knowledge Tracing} integrado ao Ecossistema CEDIS, capaz de diagnosticar para cada estudante os conceitos que ele ainda não domina e sinalizar para o professor os conteúdos com menor índice de absorção pela turma.
 
     \item \textbf{Personas Segmentadas (Público de validação do MVP):} Delimita os três segmentos que utilizarão e validarão o incremento inicial:
     \begin{itemize}
         \item \textit{Segmento de Estudantes Universitários (Foco primário):} Estudantes de graduação da UnB (representados por João Guilherme e Marina Silva) matriculados em turmas que utilizam o CEDIS Slides e o Learning Passport;
-        \item \textit{Segmento Docente (Foco primário):} Professores da UnB vinculados ao CEDIS (representados por Marcelo Andrade e Patrícia Silva) que lecionam turmas numerosas com materiais e questões mapeados no Concept Studio;
+        \item \textit{Segmento Docente (Foco primário):} Professores da UnB vinculados ao CEDIS (representados por Marcelo Andrade e Patrícia Silva) que lecionam turmas de 60 a 100 alunos com materiais e questões mapeados no Concept Studio;
         \item \textit{Segmento Aprendiz Autônomo (Foco complementar):} Profissionais e estudantes independentes de TI (representados por Ricardo Gomes e Letícia Carvalho) que estudam pelos materiais públicos do ecossistema e pelo Atlas do Conhecimento.
     \end{itemize}
 
@@ -809,7 +809,7 @@ A estruturação dos sete quadrantes da Figura~\ref{fig:mvp-canvas} amarra de fo
     \begin{itemize}
         \item \textit{Discente UnB:} Responder às atividades e aos questionários com o Learning Passport $\rightarrow$ consultar no Cognita os conceitos ainda não dominados $\rightarrow$ revisar os tópicos prioritários no Atlas do Conhecimento;
         \item \textit{Docente CEDIS:} Aplicar atividades na turma $\rightarrow$ visualizar no Cognita os conceitos com menor absorção coletiva e as possíveis origens do gargalo $\rightarrow$ direcionar a revisão pedagógica na aula seguinte;
-        \item \textit{Aluno Externo:} Praticar questionários públicos com o Learning Passport $\rightarrow$ descobrir lacunas teóricas no Cognita $\rightarrow$ estudar os conceitos indicados e validar autonomamente a evolução do domínio.
+        \item \textit{Aluno Externo:} Praticar questionários públicos com o Learning Passport $\rightarrow$ descobrir lacunas teóricas no Cognita $\rightarrow$ estudar os conceitos indicados e validar de forma autônoma a evolução do domínio.
     \end{itemize}
 
     \item \textbf{Funcionalidades (Escopo funcional enxuto do MVP):} Agrupa os blocos de capacidades que compõem as oito ondas do MVP:
@@ -822,7 +822,7 @@ A estruturação dos sete quadrantes da Figura~\ref{fig:mvp-canvas} amarra de fo
         \item Indicação visual no Deck Manager dos materiais que necessitam de reforço dentro de um conceito e garantia de privacidade mediante exclusão de dados preditivos vinculados ao passaporte em conformidade com a LGPD.
     \end{itemize}
 
-    \item \textbf{Cronograma (Planejamento temporal das entregas):} Estrutura o horizonte de implementação em 11 \textit{Sprints} de aproximadamente 10 dias cada (de 15/02/2027 a 22/06/2027), compreendendo 8 ondas de desenvolvimento para os 20 requisitos do MVP (respeitando o teto de 5 pontos de esforço \textit{E} por onda) e 3 \textit{Sprints} finais de estabilização:
+    \item \textbf{Cronograma (Planejamento temporal das entregas):} Estrutura o horizonte de implementação em 11 \textit{Sprints} de 9 a 11 dias úteis ou corridos conforme o calendário (de 15/02/2027 a 22/06/2027), compreendendo 8 ondas de desenvolvimento para os 20 requisitos do MVP (respeitando o teto de 5 pontos de esforço \textit{E} por onda) e 3 \textit{Sprints} finais de estabilização:
     \begin{itemize}
         \item \textit{Sprints 1 a 3 (15/02 a 20/03/2027):} Base e retreinamento do modelo KT, probabilidade, confiança e explicação de domínio no Atlas e identificação de baixa absorção no Analytics;
         \item \textit{Sprints 4 a 6 (22/03 a 24/04/2027):} Priorização, atualização por interação e histórico no Atlas, ranqueamento e explicação de estimativas no Analytics e registro de métricas de treino;
@@ -831,11 +831,11 @@ A estruturação dos sete quadrantes da Figura~\ref{fig:mvp-canvas} amarra de fo
         \item \textit{Sprints 10 e 11 (31/05 a 22/06/2027):} Congelamento de código (\textit{code freeze}) e encerramento.
     \end{itemize}
 
-    \item \textbf{Resultado Esperado (Hipóteses qualitativas de valor):} Explicita quatro hipóteses de valor: (i) os estudantes priorizam os seus estudos no Atlas do Conhecimento e recuperam o domínio de conceitos defasados; (ii) os professores identificam cedo os conceitos com baixa absorção e direcionam revisões antes das avaliações; (iii) o ecossistema passa de métricas descritivas de uso ao diagnóstico do domínio de conceitos; e (iv) estudantes e docentes adotam o diagnóstico com confiança, apoiados pela explicação das estimativas e pela conformidade com a LGPD.
+    \item \textbf{Resultado Esperado (Hipóteses qualitativas de valor):} Explicita quatro hipóteses de valor: (i) os estudantes priorizam os seus estudos no Atlas do Conhecimento e recuperam o domínio de conceitos defasados; (ii) os professores identificam os conceitos com baixa absorção antes das avaliações somativas e direcionam revisões; (iii) o ecossistema passa de métricas descritivas de uso ao diagnóstico do domínio de conceitos; e (iv) estudantes e docentes adotam o diagnóstico com confiança, apoiados pela explicação das estimativas e pela conformidade com a LGPD.
 
     \item \textbf{Métricas para Validar as Hipóteses de Negócio (Indicadores quantitativos):} Define as métricas que serão utilizadas para validar as hipóteses do MVP (Seção~\ref{subsec:fase2}):
     \begin{itemize}
-        \item \textit{Qualidade preditiva do modelo KT:} AUC-ROC, que mede a capacidade do modelo de distinguir respostas corretas de incorretas independentemente de um limiar de decisão; acurácia (ACC), que avalia a proporção de respostas previstas corretamente; e RMSE, que mede o erro entre a probabilidade prevista e a resposta observada, refletindo a calibração das estimativas. As três métricas são comparadas às de um modelo de referência (\textit{baseline});
+        \item \textit{Qualidade preditiva do modelo KT:} AUC-ROC, que mede a capacidade do modelo de distinguir respostas corretas de incorretas em todos os limiares de decisão; acurácia (ACC), que avalia a proporção de respostas previstas segundo o rótulo observado; e RMSE, que mede o erro entre a probabilidade prevista e a resposta observada, refletindo a calibração das estimativas. As três métricas são comparadas às de um modelo de referência (\textit{baseline});
         \item \textit{Concordância dos diagnósticos:} correlação entre a absorção dos conceitos estimada pelo Cognita e a absorção percebida pelo docente, que verifica a hipótese (ii);
         \item \textit{Usabilidade:} pontuação na escala SUS, que verifica a hipótese (iv) quanto à facilidade de adoção das telas do módulo.
     \end{itemize}
@@ -845,7 +845,7 @@ A estruturação dos sete quadrantes da Figura~\ref{fig:mvp-canvas} amarra de fo
 \section{Arquitetura}
 \label{sec:arquitetura}
 
-A arquitetura do módulo Cognita parte do levantamento técnico do Ecossistema CEDIS (Seção~\ref{sec:dados-coletados}) e define como o novo serviço se integra aos componentes, aos bancos de dados e aos contratos de comunicação já em operação \cite{kleppmann_designing_2017, richards_fundamentals_2020}. Esta seção apresenta a arquitetura atual do ecossistema, as APIs que fornecem os dados necessários ao rastreamento de conhecimento e a arquitetura proposta para o módulo.
+A arquitetura do módulo distribuído Cognita parte do levantamento técnico do Ecossistema CEDIS (Seção~\ref{sec:dados-coletados}) e define como o novo serviço se integra aos componentes, aos bancos de dados e aos contratos de comunicação já em operação \cite{kleppmann_designing_2017, richards_fundamentals_2020}. Esta seção apresenta a arquitetura atual do ecossistema, as APIs que fornecem os dados necessários ao rastreamento de conhecimento e a arquitetura proposta para o módulo.
 
 \subsection{Arquitetura Atual do Ecossistema}
 \label{subsec:arquitetura-atual}
@@ -860,7 +860,7 @@ A Figura~\ref{fig:arquitetura-atual} representa a arquitetura atual do ecossiste
 \legend{Fonte: Elaborado pelos autores a partir do levantamento técnico do repositório CEDIS Deck Manager (\textit{commit} \texttt{3bb454a}, 2026).}
 \end{figure}
 
-Para o projeto do Cognita, três características dessa arquitetura são determinantes. A primeira é a separação dos fluxos na borda: o navegador comunica-se apenas com o \textit{gateway}, que encaminha os fluxos administrativos ao \textit{manager}, as respostas às atividades ao \textit{cedis-slides-api} e os eventos de aprendizagem ao \textit{cedis-la-ingest}. A segunda é o isolamento da persistência: o \textit{manager} e o \textit{cedis-slides-api} mantêm bancos PostgreSQL próprios, enquanto o \textit{cedis-la-ingest} não possui banco dedicado e apenas articula os vínculos entre respostas, identidade e eventos. A terceira é a existência de ciclos de retenção distintos para a telemetria operacional, para as respostas e para os dados analíticos, o que impede tratar esses registros como equivalentes.
+Para o projeto do Cognita, três características da arquitetura atual do ecossistema são determinantes. A primeira é a separação dos fluxos na borda: o navegador comunica-se apenas com o \textit{gateway}, que encaminha os fluxos administrativos ao \textit{manager}, as respostas às atividades ao \textit{cedis-slides-api} e os eventos de aprendizagem ao \textit{cedis-la-ingest}. A segunda é o isolamento da persistência: o \textit{manager} e o \textit{cedis-slides-api} mantêm bancos PostgreSQL próprios, enquanto o \textit{cedis-la-ingest} não possui banco dedicado e apenas articula os vínculos entre respostas, identidade e eventos. A terceira é a existência de ciclos de retenção distintos para a telemetria operacional, para as respostas e para os dados analíticos, o que impede tratar esses três tipos de registro como equivalentes.
 
 Como cada serviço mantém o seu próprio banco, as relações entre domínios de serviços diferentes não são chaves estrangeiras físicas, mas referências lógicas \cite{kleppmann_designing_2017}. A Figura~\ref{fig:modelo-logico-cross-service} apresenta o modelo lógico do \textit{manager}, reconstruído a partir do código-fonte, com os tipos de dados, a obrigatoriedade dos atributos (\texttt{NN}, \textit{not null}) e as multiplicidades das relações.
 
@@ -872,19 +872,19 @@ Como cada serviço mantém o seu próprio banco, as relações entre domínios d
 \legend{Fonte: Elaborado pelos autores a partir do levantamento técnico do repositório CEDIS Deck Manager (\textit{commit} \texttt{3bb454a}, 2026).}
 \end{figure}
 
-As entidades internas do \textit{manager}, como \textit{DeckEvent}, \textit{DeckAccess} e \textit{ContentVersion}, relacionam-se fisicamente com \textit{Deck}, \textit{Folder} e com a entidade de usuários (\textit{Person}). Já as entidades \textit{QuestionActivityMap} e \textit{LearningAnalyticsIngestLink}, na porção direita do diagrama, referenciam logicamente três domínios externos: as questões e conceitos do \textit{cedis-atlas} (\textit{Dominio\_Atlas\_Questao}), a identidade consentida do Learning Passport (\textit{Dominio\_Identity\_Suite}) e as respostas do \textit{cedis-slides-api} (\textit{activity\_responses}). Essa estrutura define quatro pontos nos quais o Cognita deve buscar os seus dados:
+As entidades internas do \textit{manager}, como \textit{DeckEvent}, \textit{DeckAccess} e \textit{ContentVersion}, relacionam-se por chaves estrangeiras físicas com \textit{Deck}, \textit{Folder} e com a entidade de usuários (\textit{Person}). As entidades \textit{QuestionActivityMap} e \textit{LearningAnalyticsIngestLink}, na porção direita do diagrama, referenciam por referências lógicas três domínios externos: as questões e conceitos do \textit{cedis-atlas} (\textit{Dominio\_Atlas\_Questao}), a identidade consentida do Learning Passport (\textit{Dominio\_Identity\_Suite}) e as respostas do \textit{cedis-slides-api} (\textit{activity\_responses}). A estrutura de vínculos do \textit{manager} define quatro pontos nos quais o Cognita deve buscar os seus dados:
 
 \begin{itemize}
     \item \textbf{Matriz Q:} o vínculo entre \textit{QuestionActivityMap} e as questões do \textit{cedis-atlas}, que associa cada atividade e questão ao conceito avaliado (\texttt{concept\_id});
-    \item \textbf{Desempenho observado:} as respostas às atividades, registradas em \textit{activity\_\allowbreak responses}, e as respostas aos questionários do Concept Studio + Questionários, mantidas pelo \textit{cedis-atlas}, das quais se extrai a observação $a_t$;
-    \item \textbf{Reconciliação e ordenação temporal:} a entidade \textit{LearningAnalyticsIngestLink}, que vincula o evento de aprendizagem à resposta persistida e fornece os carimbos de tempo necessários para ordenar a sequência $X = \{(q_1, a_1), \ldots, (q_t, a_t)\}$;
+    \item \textbf{Desempenho observado:} as respostas às atividades, registradas em \textit{activity\_\allowbreak responses}, e as respostas aos questionários do Concept Studio + Questionários, mantidas pelo \textit{cedis-atlas}, das quais se extrai o indicador binário de acerto ou erro;
+    \item \textbf{Reconciliação e ordenação temporal:} a entidade \textit{LearningAnalyticsIngestLink}, que vincula o evento de aprendizagem à resposta persistida e fornece os carimbos de tempo necessários para ordenar a sequência temporal de interações;
     \item \textbf{Identidade longitudinal consentida:} o vínculo de \textit{LearningAnalyticsIngestLink} com o Learning Passport (\texttt{identity\_person\_id}), que permite acompanhar o estudante ao longo do tempo apenas quando há consentimento ativo, superando a rotação diária do identificador de telemetria.
 \end{itemize}
 
 \subsection{APIs do Ecossistema}
 \label{subsec:apis-ecossistema}
 
-Na ausência de chaves estrangeiras entre os bancos dos serviços, a integração do ecossistema depende das suas APIs e dos contratos de dados entre os serviços. Essas integrações utilizam autenticação e autorização via OAuth2 e \textit{OpenID Connect} (OIDC), autorização por \textit{tokens} entre serviços e assinatura de mensagens via HMAC-SHA256. A Figura~\ref{fig:pipeline-coleta-apis} sintetiza os dez estágios pelos quais uma interação passa, desde a captura no navegador até o consumo analítico.
+Na ausência de chaves estrangeiras entre os bancos dos serviços, a integração do ecossistema depende das suas APIs e dos contratos de dados entre os serviços. As integrações entre componentes utilizam autenticação e autorização via OAuth2 e \textit{OpenID Connect} (OIDC), autorização por \textit{tokens} entre serviços e assinatura de mensagens via HMAC-SHA256. A Figura~\ref{fig:pipeline-coleta-apis} sintetiza os dez estágios pelos quais uma interação passa entre a captura no navegador e o consumo analítico.
 
 \begin{figure}[H]
 \caption{\textit{Pipeline} de coleta, validação, anonimização e reconciliação de dados através das APIs do ecossistema}
@@ -894,11 +894,11 @@ Na ausência de chaves estrangeiras entre os bancos dos serviços, a integraçã
 \legend{Fonte: Elaborado pelos autores a partir do levantamento técnico do repositório CEDIS Deck Manager (\textit{commit} \texttt{3bb454a}, 2026).}
 \end{figure}
 
-Esse \textit{pipeline} é percorrido por três fluxos principais:
+O \textit{pipeline} ilustrado na Figura~\ref{fig:pipeline-coleta-apis} é percorrido por três fluxos principais:
 
 \begin{enumerate}
-    \item \textbf{Telemetria (\textit{manager}):} os eventos de navegação são validados contra a taxonomia de eventos (estágios 1 a 3), minimizados e pseudonimizados conforme descrito na Seção~\ref{subsec:privacidade} (estágio 4), persistidos em \textit{DeckEvent} (estágio 6) e encaminhados ao \textit{cedis-la-ingest} (estágio 7). Para o Cognita, esse fluxo interessa apenas como fonte auxiliar de carimbos de tempo;
-    \item \textbf{Respostas (\textit{cedis-slides-api}):} cada resposta submetida no CEDIS Slides passa pelo controle de acesso da sessão e pela validação do formato (estágios 2 e 3) e é registrada em \textit{activity\_responses}, com o seu identificador (\texttt{response\_id}) e o conteúdo da resposta (\texttt{response\_json}) (estágios 5 e 6). É desse fluxo que provém a evidência de desempenho das atividades em sala de aula;
+    \item \textbf{Telemetria (\textit{manager}):} os eventos de navegação são validados contra a taxonomia de eventos (estágios 1 a 3), minimizados e pseudonimizados conforme descrito na Seção~\ref{subsec:privacidade} (estágio 4), persistidos em \textit{DeckEvent} (estágio 6) e encaminhados ao \textit{cedis-la-ingest} (estágio 7). Para o Cognita, a trilha de telemetria interessa apenas como fonte auxiliar de carimbos de tempo;
+    \item \textbf{Respostas (\textit{cedis-slides-api}):} cada resposta submetida no CEDIS Slides passa pelo controle de acesso da sessão e pela validação do formato (estágios 2 e 3) e é registrada em \textit{activity\_responses}, com o seu identificador (\texttt{response\_id}) e o conteúdo da resposta (\texttt{response\_json}) (estágios 5 e 6). É da trilha de respostas do \textit{cedis-slides-api} que provém a evidência de desempenho das atividades em sala de aula;
     \item \textbf{Ingestão de \textit{Learning Analytics} (\textit{cedis-la-ingest}):} os eventos de aprendizagem são recebidos e validados (estágio 5) e vinculados à resposta correspondente e, quando há consentimento, à identidade do estudante no Learning Passport (estágio 7). O vínculo é registrado em \textit{LearningAnalyticsIngestLink} e combinado ao mapeamento questão-conceito de \textit{QuestionActivityMap} (estágio 8).
 \end{enumerate}
 
@@ -940,11 +940,11 @@ A Tabela~\ref{tab:apis-ecossistema} sistematiza as APIs e os serviços relevante
 \end{longtable}
 }
 
-O levantamento das APIs evidenciou ainda quatro restrições que condicionam o consumo desses dados pelo Cognita:
+O levantamento das APIs evidenciou ainda quatro restrições que condicionam o consumo dos registros do ecossistema pelo Cognita:
 
 \begin{enumerate}
     \item \textbf{Assimetria entre evento e resposta:} o evento \textit{activity\_submitted} e a resposta persistida trafegam por rotas distintas, de modo que falhas de rede podem gerar eventos sem resposta ou respostas sem evento. A reconciliação depende, portanto, do identificador \texttt{response\_id} e de mecanismos de idempotência;
-    \item \textbf{Heterogeneidade das respostas:} o campo \texttt{response\_json} acomoda formatos diferentes (múltipla escolha, Likert e texto aberto), o que exige filtrar apenas as atividades objetivas antes de extrair $a_t$ (Seção~\ref{subsubsec:oe4});
+    \item \textbf{Heterogeneidade das respostas:} o campo \texttt{response\_json} acomoda formatos diferentes (múltipla escolha, Likert e texto aberto), o que exige filtrar apenas as atividades objetivas antes de extrair a variável binária de correção (Seção~\ref{subsubsec:oe4});
     \item \textbf{Referências órfãs:} por serem referências lógicas, \texttt{question\_id}, \texttt{response\_id} e \texttt{identity\_person\_id} podem apontar para registros inexistentes, e algumas atividades podem ainda não estar vinculadas a questões;
     \item \textbf{Reprodutibilidade:} como os contratos do \textit{cedis-core} ficam em um repositório separado, cada extração deve registrar a versão desse pacote utilizada, e os carimbos de tempo dos diferentes serviços devem ser normalizados em UTC.
 \end{enumerate}
@@ -952,10 +952,10 @@ O levantamento das APIs evidenciou ainda quatro restrições que condicionam o c
 \subsection{Arquitetura Proposta para o Cognita}
 \label{subsec:arquitetura-proposta}
 
-A arquitetura do Cognita foi projetada a partir da arquitetura atual, das APIs existentes e dos requisitos da Seção~\ref{sec:requisitos}. Conforme a delimitação de escopo (Seção~\ref{subsubsec:e-nao-e-faz-nao-faz}), o Cognita não possui interface própria: trata-se de um serviço acoplado ao CEDIS Learning Analytics, cujas funcionalidades aparecem nas interfaces das aplicações existentes do ecossistema por meio de APIs internas. Para conciliar consultas de baixa latência com o treinamento em lote do modelo, a arquitetura separa o caminho de inferência, executado a cada nova resposta, do caminho de treinamento, executado periodicamente \cite{kleppmann_designing_2017, bass_software_2021}. A Figura~\ref{fig:arquitetura-cognita} apresenta as fontes de dados consumidas (à esquerda), os seis componentes internos e o banco de dados do módulo (ao centro) e as aplicações que exibem os resultados (à direita).
+A arquitetura do Cognita foi projetada a partir da arquitetura atual, das APIs existentes e dos requisitos da Seção~\ref{sec:requisitos}. Conforme a delimitação de escopo (Seção~\ref{subsubsec:e-nao-e-faz-nao-faz}), o Cognita não possui interface própria: trata-se de um módulo distribuído acoplado ao CEDIS Learning Analytics, cujas funcionalidades são entregues nas interfaces das aplicações do ecossistema (Atlas do Conhecimento, Concept Studio + Questionários, CEDIS Slides, CEDIS Learning Analytics, CEDIS Deck Manager e CEDIS Learning Passport) por meio de APIs internas. Para conciliar consultas de baixa latência com o treinamento em lote do modelo, a arquitetura separa o caminho de inferência, executado a cada nova resposta, do caminho de treinamento, executado em ciclos agendados ou acionados por volume \cite{kleppmann_designing_2017, bass_software_2021}. A Figura~\ref{fig:arquitetura-cognita} apresenta as fontes de dados consumidas (à esquerda), os seis componentes internos e o banco de dados do módulo (ao centro) e as aplicações que exibem os resultados (à direita).
 
 \begin{figure}[H]
-\caption{Arquitetura proposta do Cognita integrada ao ecossistema}
+\caption{Arquitetura proposta do Módulo Distribuído Cognita integrada ao ecossistema}
 \label{fig:arquitetura-cognita}
 \centering
 \includegraphics[width=\textwidth]{figuras/arquiteturaCognita.png}
@@ -966,10 +966,10 @@ Os seis componentes representados na Figura~\ref{fig:arquitetura-cognita} têm a
 
 \begin{enumerate}
     \item \textbf{Conector de Ingestão, Validação e Reconciliação:} consome as respostas do CEDIS Slides e do Concept Studio + Questionários, os eventos do \textit{cedis-la-ingest}, o estado de consentimento do Learning Passport, os vínculos e a seleção de \textit{decks} do \textit{manager} e a estrutura de conceitos do \textit{cedis-atlas}. Aplica os critérios de inclusão descritos na Seção~\ref{subsubsec:oe4}, entre eles o consentimento ativo (RNF14) e a habilitação do \textit{deck} pelo docente (RF04), trata as inconsistências recuperáveis, como envios duplicados, e registra os descartes com o respectivo motivo em uma tabela de auditoria (RF03 e RNF07);
-    \item \textbf{Engenharia de Atributos e Sequenciamento:} constrói a Matriz Q a partir dos vínculos entre questões e conceitos, importa as relações de pré-requisito do Concept Studio, extrai a observação $a_t$ da primeira tentativa de cada resposta, registra a sua origem (atividade em sala de aula ou questionário individual) e ordena as respostas de cada estudante por conceito, produzindo as sequências consumidas pelo BKT;
-    \item \textbf{Motor de Treinamento BKT e \textit{Quality Gate}:} estima os parâmetros do BKT por conceito, com chute e descuido distintos por origem e parâmetros globais para os conceitos com poucas respostas (Seção~\ref{subsubsec:oe4}). O treinamento é disparado por agendamento ou por volume de novas respostas, conforme a política de treino (RF02 e RF04), e é executado em segundo plano, com duração máxima de 6 horas (RNF11). Cada versão candidata é avaliada por validação cruzada agrupada por estudante e só é promovida se superar o modelo de referência e não reduzir a AUC do modelo vigente em mais de 0,01 (RNF05). Caso contrário, a versão anterior permanece em operação (RNF06);
-    \item \textbf{Motor de Inferência, Priorização e Explicabilidade:} a cada nova resposta válida, atualiza a probabilidade de domínio do estudante no conceito correspondente por meio das Equações~\ref{eq:bkt-correta} a~\ref{eq:bkt-transicao}, em até 60 segundos (RNF10), e registra a variação na série histórica. Com base nessa probabilidade e nos limiares da Tabela~\ref{tab:limiares}, classifica o conceito como dominado, em progresso, a revisar ou sem evidências, calcula o grau de confiança da estimativa e gera a lista \textit{Revise primeiro}, que prioriza os conceitos de menor domínio que servem de pré-requisito para os próximos destinos da rota do estudante. Também estrutura os motivos da estimativa em linguagem acessível, como o total de acertos e erros e a origem das respostas;
-    \item \textbf{Agregador de Turma e Governança LGPD:} consolida as estimativas individuais em indicadores por curso, turma, período e conceito (RF11 a RF15), como a proporção de estudantes com domínio, o ranqueamento dos conceitos por nível de absorção e a evolução semanal dessa absorção. Calcula também a confiança e a amostra das estimativas coletivas (RF18), as explicações para o docente (RF19) e a indicação dos materiais que precisam de reforço (RF20), segundo os limiares da Tabela~\ref{tab:limiares}. No plano da privacidade, suprime os indicadores de grupos com menos de cinco estudantes (RNF15) e executa a exclusão dos dados preditivos de um passaporte em até 48 horas após a solicitação (RF24 e RNF16), sem apagar os dados do estudante nos demais produtos do ecossistema;
+    \item \textbf{Engenharia de Atributos e Sequenciamento:} constrói a Matriz Q a partir dos vínculos entre questões e conceitos, importa as relações de pré-requisito do Concept Studio, extrai a classificação binária (acerto ou erro) da primeira tentativa de cada resposta, registra a sua origem (atividade em sala de aula ou questionário individual) e ordena as respostas de cada estudante por conceito, produzindo as sequências consumidas pelo BKT;
+    \item \textbf{Motor de Treinamento BKT e \textit{Quality Gate}:} estima os parâmetros do BKT por conceito, com chute e descuido distintos por origem e parâmetros globais para os conceitos com número de interações inferior ao mínimo configurado na política de treino (Seção~\ref{subsubsec:oe4}). O treinamento é disparado por agendamento ou por volume de novas respostas, conforme a política de treino (RF02 e RF04), e é executado em segundo plano, com duração máxima de 6 horas (RNF11). Cada versão candidata é avaliada por validação cruzada agrupada por estudante e só é promovida se superar o modelo de referência e não reduzir a AUC do modelo vigente em mais de 0,01 (RNF05). Caso contrário, a versão anterior permanece em operação (RNF06);
+    \item \textbf{Motor de Inferência, Priorização e Explicabilidade:} a cada nova resposta válida, atualiza a probabilidade de domínio do estudante no conceito correspondente por meio das equações de atualização a posteriori pelo Teorema de Bayes e da equação de transição de aprendizagem de Markov, em até 60 segundos (RNF10), e registra a variação na série histórica. Com base nessa probabilidade e nos limiares da Tabela~\ref{tab:limiares}, classifica o conceito como dominado, em progresso, a revisar ou sem evidências, calcula o grau de confiança da estimativa e gera a lista \textit{Revise primeiro}, que prioriza os conceitos de menor domínio que servem de pré-requisito para os próximos destinos da rota do estudante. Também estrutura os motivos da estimativa em linguagem acessível, como o total de acertos e erros e a origem das respostas;
+    \item \textbf{Agregador de Turma e Governança LGPD:} consolida as estimativas individuais em indicadores por curso, turma, período e conceito (RF11 a RF15), como a proporção de estudantes com domínio, o ranqueamento dos conceitos por nível de absorção e a evolução semanal dessa absorção. Calcula também a confiança e a amostra das estimativas coletivas (RF18), as explicações para o docente (RF19) e a indicação dos materiais que precisam de reforço (RF20), segundo os limiares da Tabela~\ref{tab:limiares}. O componente também suprime os indicadores de grupos com menos de cinco estudantes (RNF15) e executa a exclusão dos dados preditivos de um passaporte em até 48 horas após a solicitação (RF24 e RNF16), sem apagar os dados do estudante nos demais produtos do ecossistema;
     \item \textbf{Camada de APIs Internas:} expõe os resultados às aplicações do ecossistema por meio de \textit{endpoints} REST internos, protegidos por OAuth2/OIDC, assinatura HMAC-SHA256 e transporte HTTPS (RNF17), e atende às metas de disponibilidade e de tempo de resposta definidas nos RNF04, RNF08 e RNF09. Os estados preditivos, as versões do modelo, as séries históricas e os registros de auditoria são armazenados em um banco PostgreSQL próprio, isolado dos bancos dos demais serviços (Seção~\ref{sec:modelagem-dados}).
 \end{enumerate}
 
@@ -982,7 +982,7 @@ A modelagem de dados do Cognita compreende duas partes: as entidades e os atribu
 \subsection{Entidades e Atributos Utilizados}
 \label{subsec:entidades-utilizadas}
 
-A Tabela~\ref{tab:entidades-cognita} seleciona, a partir do modelo de dados e dos contratos das APIs do ecossistema (detalhados na Seção~\ref{sec:dados-coletados} e na Seção~\ref{subsec:apis-ecossistema}), as entidades consumidas como entrada pelo módulo Cognita, especificando o serviço de origem, os nomes reais dos atributos utilizados e a finalidade de cada conjunto de dados dentro do módulo.
+A Tabela~\ref{tab:entidades-cognita} seleciona, a partir do modelo de dados e dos contratos das APIs do ecossistema (detalhados na Seção~\ref{sec:dados-coletados} e na Seção~\ref{subsec:apis-ecossistema}), as entidades consumidas como entrada pelo módulo distribuído Cognita, especificando o serviço de origem, os nomes reais dos atributos utilizados e a finalidade de cada conjunto de dados dentro do módulo.
 
 {\small
 \begin{longtable}{>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}p{2.4cm}>{\raggedright\arraybackslash}p{3.8cm}>{\raggedright\arraybackslash}p{4.6cm}}
@@ -1003,13 +1003,13 @@ A Tabela~\ref{tab:entidades-cognita} seleciona, a partir do modelo de dados e do
 \hline
 \multicolumn{4}{l}{Fonte: Elaborado pelos autores a partir do levantamento técnico realizado.} \\
 \endlastfoot
-\textit{activity\_\allowbreak responses} & \textit{cedis-slides-api} & \textit{response\_id}, \textit{deck\_slug}, \textit{activity\_id}, \textit{session\_code}, \textit{anon\_participant\_\allowbreak hash}, \textit{response\_json}, \textit{created\_at} & Fonte primária da evidência observável de desempenho ($a_t \in \{0, 1\}$ extraído de \textit{response\_json}), do instante de submissão e da taxa de erro por atividade para identificação de materiais que precisam de reforço. \\
+\textit{activity\_\allowbreak responses} & \textit{cedis-slides-api} & \textit{response\_id}, \textit{deck\_slug}, \textit{activity\_id}, \textit{session\_code}, \textit{anon\_participant\_\allowbreak hash}, \textit{response\_json}, \textit{created\_at} & Fonte primária da evidência observável de desempenho (acerto ou erro binário extraído de \textit{response\_json}), do instante de submissão e da taxa de erro por atividade para identificação de materiais que precisam de reforço. \\
 \hline
 \textit{LearningAnalytics\allowbreak IngestLink} & \textit{manager} / \textit{cedis-la-ingest} & \textit{id}, \textit{ingest\_event\_id}, \textit{response\_id}, \textit{identity\_person\_id}, \textit{identity\_group\_id}, \textit{identity\_context\_id}, \textit{metadata\_json} & Elo central de reconciliação \textit{cross-service} que vincula o evento de aprendizagem e a resposta persistida ao pseudônimo longitudinal do passaporte do estudante e ao contexto de curso e turma. \\
 \hline
 \textit{QuestionActivity\allowbreak Map} & \textit{manager} & \textit{id}, \textit{deck\_id}, \textit{activity\_id}, \textit{question\_id}, \textit{created\_at} & Mapeia cada atividade interativa de um \textit{deck} à respectiva questão avaliativa (\textit{question\_id}), permitindo verificar se o \textit{deck} possui mapeamento completo ou parcial para o treino e associar erros aos materiais no Deck Manager. \\
 \hline
-\textit{DeckEvent} & \textit{manager} & \textit{id}, \textit{deck\_id}, \textit{event\_type}, \textit{activity\_id}, \textit{session\_code}, \textit{occurred\_at}, \textit{metadata\_json} & Fornece o carimbo temporal da interação (\textit{occurred\_at} para \textit{activity\_started} e \textit{activity\_submitted}), auxiliando na deduplicação de envios repetidos e na reordenação cronológica da sequência $X$. \\
+\textit{DeckEvent} & \textit{manager} & \textit{id}, \textit{deck\_id}, \textit{event\_type}, \textit{activity\_id}, \textit{session\_code}, \textit{occurred\_at}, \textit{metadata\_json} & Fornece o carimbo temporal da interação (\textit{occurred\_at} para \textit{activity\_started} e \textit{activity\_submitted}), auxiliando na deduplicação de envios repetidos e na reordenação cronológica da sequência de interações. \\
 \hline
 \textit{Deck}, \textit{Folder} e \textit{ContentVersion} & \textit{manager} & \textit{id}, \textit{folder\_id}, \textit{slug}, \textit{title}, \textit{version}, \textit{status}, \textit{owner\_user\_id}, \textit{settings}, \textit{checksum} & Contextualiza a pasta e os \textit{decks} do curso, armazena nas configurações se o \textit{deck} está habilitado para uso no treinamento do Cognita e identifica os materiais que demandam reforço por conceito. \\
 \hline
@@ -1022,30 +1022,30 @@ A Tabela~\ref{tab:entidades-cognita} seleciona, a partir do modelo de dados e do
 \end{longtable}
 }
 
-\subsection{Modelo Lógico de Dados do Módulo Cognita}
+\subsection{Modelo Lógico de Dados do Módulo Distribuído Cognita}
 \label{subsec:der-cognita}
 
 O modelo lógico relacional do Cognita, apresentado na Figura~\ref{fig:der-cognita}, cobre todo o ciclo de operação do módulo: a política de treino, as versões e os parâmetros do BKT, a auditoria da validação de dados, as estimativas de domínio e o seu histórico, as explicações e a exclusão de dados exigida pela LGPD. A figura indica os tipos de dados, a obrigatoriedade (\texttt{NN}, \textit{not null}) e a unicidade dos atributos, as chaves primárias e estrangeiras e as cardinalidades, em notação \textit{Crow's Foot}.
 
 \begin{figure}[H]
-\caption{Modelo lógico de dados do módulo Cognita}
+\caption{Modelo lógico de dados do Módulo Distribuído Cognita}
 \label{fig:der-cognita}
 \centering
 \includegraphics[width=\textwidth]{figuras/ModeloCognita.png}
 \legend{Fonte: Elaborado pelos autores.}
 \end{figure}
 
-O modelo é composto por oito tabelas, dispostas da esquerda para a direita segundo o fluxo de processamento do módulo. À esquerda, a tabela \textit{ValidationAuditLog} registra os dados tratados e descartados na ingestão. Na parte superior, encadeiam-se as tabelas do modelo preditivo: cada política de treino (\textit{TrainingPolicy}) gera versões do modelo (\textit{KTModelVersion}), e cada versão possui os parâmetros dos conceitos (\textit{ConceptBKTParameter}). Na parte inferior, cada estudante com consentimento (\textit{ConsentSubject}) possui as suas respostas reconciliadas (\textit{ReconciledInteraction}) e o seu estado atual de domínio em cada conceito (\textit{StudentConceptMastery}). À direita, a tabela \textit{StudentMasteryHistory} guarda a série histórica das estimativas, ligando cada atualização à resposta que a causou e à versão do modelo utilizada. A Tabela~\ref{tab:der-entidades-cognita} sintetiza as chaves, os relacionamentos e o papel funcional de cada tabela modelada para o Cognita. O dicionário de dados completo de cada tabela --- contemplando descrições, observações, todos os atributos, tipos de dados, tamanhos e restrições de domínio --- encontra-se detalhado no Anexo~\ref{an:dicionario-dados}.
+O modelo é composto por oito tabelas, dispostas da esquerda para a direita segundo o fluxo de processamento do módulo. À esquerda, a tabela \textit{ValidationAuditLog} registra os dados tratados e descartados na ingestão. Na parte superior, encadeiam-se as tabelas do modelo preditivo: cada política de treino (\textit{TrainingPolicy}) gera versões do modelo (\textit{KTModelVersion}), e cada versão possui os parâmetros dos conceitos (\textit{ConceptBKTParameter}). Na parte inferior, cada estudante com consentimento (\textit{ConsentSubject}) possui as suas respostas reconciliadas (\textit{ReconciledInteraction}) e o seu estado atual de domínio em cada conceito (\textit{StudentConceptMastery}). À direita, a tabela \textit{StudentMasteryHistory} guarda a série histórica das estimativas, ligando cada atualização à resposta que a causou e à versão do modelo utilizada. A Tabela~\ref{tab:der-entidades-cognita} sintetiza as chaves, os relacionamentos e o papel funcional de cada tabela modelada para o Cognita. O dicionário de dados completo de cada tabela --- contemplando descrições, observações, todos os atributos, tipos de dados, tamanhos e restrições de domínio --- encontra-se detalhado no Apêndice~\ref{ap:dicionario-dados}.
 
 {\small
 \begin{longtable}{>{\raggedright\arraybackslash}p{3.4cm}>{\raggedright\arraybackslash}p{4.2cm}>{\raggedright\arraybackslash}p{6.2cm}}
-\caption{Especificação das entidades do modelo de dados do módulo Cognita}
+\caption{Especificação das entidades do modelo de dados do Módulo Distribuído Cognita}
 \label{tab:der-entidades-cognita} \\
 \hline
 \textbf{Entidade do Cognita} & \textbf{Chaves e Relacionamentos} & \textbf{Atributos e Papel Funcional} \\
 \hline
 \endfirsthead
-\caption[]{Especificação das entidades do modelo de dados do módulo Cognita (continuação)} \\
+\caption[]{Especificação das entidades do modelo de dados do Módulo Distribuído Cognita (continuação)} \\
 \hline
 \textbf{Entidade do Cognita} & \textbf{Chaves e Relacionamentos} & \textbf{Atributos e Papel Funcional} \\
 \hline
@@ -1060,22 +1060,22 @@ O modelo é composto por oito tabelas, dispostas da esquerda para a direita segu
 \hline
 \textit{KTModelVersion} & \texttt{id} (PK), \textit{version\_tag} (UQ), \textit{policy\_id} (FK); relaciona-se $1:N$ com \textit{ConceptBKTParameter}, \textit{StudentConceptMastery} e \textit{StudentMasteryHistory}. & Registra cada execução do histórico de treinos do modelo BKT: versão (ex.: \texttt{v12}), tipo de gatilho (\texttt{SCHEDULED} ou \texttt{VOLUME}), estado (\texttt{ACTIVE}, \texttt{CANDIDATE} ou \texttt{FAILED} para retenção de \textit{fallback}), período dos dados de treino, \textit{commit} do \textit{cedis-core}, métricas médias da validação cruzada do modelo (\textit{auc\_roc}, \textit{accuracy}, \textit{rmse}) e do modelo de referência (\textit{baseline\_auc}, \textit{baseline\_accuracy}, \textit{baseline\_rmse}), total de passaportes/respostas e duração (\textit{duration\_seconds}). \\
 \hline
-\textit{ConceptBKT\allowbreak Parameter} & \texttt{id} (PK), \textit{model\_version\_id} (FK); referência lógica a \textit{concept\_id} (\textit{cedis-atlas}); unicidade por par (versão, conceito). & Mantém os quatro parâmetros probabilísticos estimados por conceito na respectiva versão do modelo: conhecimento inicial $P(L_0)$ (\textit{p\_init}), aprendizado $P(T)$ (\textit{p\_transit}), chute $P(G) < 0{,}5$ e descuido $P(S) < 0{,}5$, estimados separadamente para os questionários individuais (\textit{p\_guess\_individual} e \textit{p\_slip\_individual}) e para as atividades em sala de aula (\textit{p\_guess\_classroom} e \textit{p\_slip\_classroom}), além do limiar de domínio (\textit{mastery\_threshold} $= 0{,}80$) e amostra de respostas utilizada no ajuste. \\
+\textit{ConceptBKT\allowbreak Parameter} & \texttt{id} (PK), \textit{model\_version\_id} (FK); referência lógica a \textit{concept\_id} (\textit{cedis-atlas}); unicidade por par (versão, conceito). & Mantém os quatro parâmetros probabilísticos estimados por conceito na respectiva versão do modelo: conhecimento inicial (\textit{p\_init}), transição de aprendizagem (\textit{p\_transit}), chute inferior a 0,50 e descuido inferior a 0,50, estimados de forma distinta para os questionários individuais (\textit{p\_guess\_individual} e \textit{p\_slip\_individual}) e para as atividades em sala de aula (\textit{p\_guess\_classroom} e \textit{p\_slip\_classroom}), além do limiar de domínio (\textit{mastery\_threshold} $= 0{,}80$) e amostra de respostas utilizada no ajuste. \\
 \hline
 \textit{ValidationAudit\allowbreak Log} & \texttt{id} (PK); indexado por lote (\textit{batch\_date}), serviço de origem (\textit{source\_service}) e referência bruta (\textit{raw\_reference\_id}). & Registra 100\% das ocorrências de saneamento (\texttt{TREATED}, como deduplicação de \textit{activity\_submitted} repetido, reordenação de horário e reconciliação via \textit{LearningAnalyticsIngestLink}) ou descarte (\texttt{DISCARDED}, como ausência de vínculo em \textit{QuestionActivityMap}), permitindo auditoria na tela de qualidade de dados e exportação em CSV. \\
 \hline
 \textit{ConsentSubject} & \textit{identity\_person\_id} (PK lógica oriunda do Learning Passport); relaciona-se $1:N$ com \textit{ReconciledInteraction} e \textit{StudentConceptMastery} com \texttt{ON DELETE CASCADE}. & Entidade âncora de governança LGPD que representa o passaporte pseudonimizado com autorização ativa para o Cognita (\textit{consent\_active}). A exclusão de um registro nesta tabela propaga o expurgo físico imediato, em cascata, apenas dos dados preditivos e históricos no Cognita, preservando os demais dados do estudante no ecossistema. \\
 \hline
-\textit{Reconciled\allowbreak Interaction} & \texttt{id} (PK), \textit{identity\_person\_id} (FK \texttt{CASCADE}), \textit{response\_id} (UQ lógico), \textit{ingest\_event\_id} (UQ lógico); relaciona-se $1:N$ com \textit{StudentMasteryHistory}. & Materializa a resposta validada a uma atividade de \textit{deck} elegível ou a um questionário, associada à Matriz Q (\textit{question\_id} e \textit{concept\_id}), registrando o resultado binário $a_t \in \{0, 1\}$ (\textit{is\_correct}), a origem (\textit{interaction\_origin}: atividade em sala de aula no CEDIS Slides ou questionário individual no Concept Studio + Questionários), o curso/turma (\textit{identity\_context\_id}) e o instante em UTC. \\
+\textit{Reconciled\allowbreak Interaction} & \texttt{id} (PK), \textit{identity\_person\_id} (FK \texttt{CASCADE}), \textit{response\_id} (UQ lógico), \textit{ingest\_event\_id} (UQ lógico); relaciona-se $1:N$ com \textit{StudentMasteryHistory}. & Materializa a resposta validada a uma atividade de \textit{deck} elegível ou a um questionário, associada à Matriz Q (\textit{question\_id} e \textit{concept\_id}), registrando o resultado binário de acerto ou erro (\textit{is\_correct}), a origem (\textit{interaction\_origin}: atividade em sala de aula no CEDIS Slides ou questionário individual no Concept Studio + Questionários), o curso/turma (\textit{identity\_context\_id}) e o instante em UTC. \\
 \hline
-\textit{StudentConcept\allowbreak Mastery} & \texttt{id} (PK), \textit{identity\_person\_id} (FK \texttt{CASCADE}), \textit{model\_version\_id} (FK); unicidade por (estudante, conceito, contexto); relaciona-se $1:N$ com \textit{StudentMasteryHistory}. & Representa o estado cognitivo atual do estudante em cada conceito: probabilidade $P(L_t)$ (\textit{p\_mastery}), situação (\textit{mastery\_status}: dominado $\ge 80\%$, em progresso $50\%$ a $79\%$, a revisar $< 50\%$ ou sem evidências), faixa provável (\textit{prob\_interval\_low/high}), prioridade de revisão ponderada por pré-requisitos (\textit{review\_priority\_score}), confiança (\textit{alta} $\ge 8$, \textit{média} $3$ a $7$, \textit{baixa} $\le 2$ evidências), contadores de tentativas/acertos e motivos em JSON (\textit{explanation\_json}). \\
+\textit{StudentConcept\allowbreak Mastery} & \texttt{id} (PK), \textit{identity\_person\_id} (FK \texttt{CASCADE}), \textit{model\_version\_id} (FK); unicidade por (estudante, conceito, contexto); relaciona-se $1:N$ com \textit{StudentMasteryHistory}. & Representa o estado cognitivo atual do estudante em cada conceito: probabilidade de domínio estimada (\textit{p\_mastery}), situação (\textit{mastery\_status}: dominado $\ge 80\%$, em progresso $50\%$ a $79\%$, a revisar $< 50\%$ ou sem evidências), faixa provável (\textit{prob\_interval\_low/high}), prioridade de revisão ponderada por pré-requisitos (\textit{review\_priority\_score}), confiança (\textit{alta} $\ge 8$, \textit{média} $3$ a $7$, \textit{baixa} $\le 2$ evidências), contadores de tentativas/acertos e motivos em JSON (\textit{explanation\_json}). \\
 \hline
-\textit{StudentMastery\allowbreak History} & \texttt{id} (PK), \textit{mastery\_id} (FK \texttt{CASCADE}), \textit{reconciled\_interaction\_id} (FK), \textit{model\_version\_id} (FK). & Armazena a série temporal longitudinal das estimativas a cada resposta processada, registrando a probabilidade anterior $P(L_t)$ (\textit{p\_mastery\_before}), a probabilidade atualizada $P(L_{t+1})$ (\textit{p\_mastery\_after}), a confiança e a data em UTC (\textit{recorded\_at}), alimentando o gráfico individual no Atlas, o quadro exibido após cada resposta a um questionário no Concept Studio + Questionários e a evolução semanal da turma no Analytics. \\
+\textit{StudentMastery\allowbreak History} & \texttt{id} (PK), \textit{mastery\_id} (FK \texttt{CASCADE}), \textit{reconciled\_interaction\_id} (FK), \textit{model\_version\_id} (FK). & Armazena a série temporal longitudinal das estimativas a cada resposta processada, registrando a probabilidade de domínio anterior (\textit{p\_mastery\_before}), a probabilidade atualizada após a interação (\textit{p\_mastery\_after}), a confiança e a data em UTC (\textit{recorded\_at}), alimentando o gráfico individual no Atlas, o quadro exibido após cada resposta a um questionário no Concept Studio + Questionários e a evolução semanal da turma no Analytics. \\
 \hline
 \end{longtable}
 }
 
-Três decisões de projeto desse modelo merecem destaque:
+O modelo lógico de dados do Cognita incorpora três decisões estruturais de projeto:
 \begin{enumerate}
     \item \textbf{Exclusão em cascata (LGPD):} o identificador pseudonimizado do passaporte fica centralizado em \textit{ConsentSubject}, e as tabelas dependentes são removidas em cascata (\texttt{ON DELETE CASCADE}). Assim, a exclusão dos dados preditivos de um estudante é feita por uma única operação, sem deixar registros órfãos, o que permite cumprir o prazo de 48 horas (RNF16);
     \item \textbf{Separação entre estado atual e histórico:} \textit{StudentConceptMastery} mantém apenas um registro por estudante, conceito e contexto, com os valores já calculados, enquanto \textit{StudentMasteryHistory} acumula a evolução a cada resposta. Assim, as consultas frequentes do estudante e as agregações do docente não precisam percorrer o histórico, o que contribui para os tempos de resposta dos RNF08 e RNF09;
@@ -1086,7 +1086,7 @@ Três decisões de projeto desse modelo merecem destaque:
 \section{Prototipação das Telas}
 \label{sec:prototipacao}
 
-Com os requisitos definidos e priorizados, foram elaborados protótipos de alta fidelidade das telas do Cognita, com o objetivo de validar, antes da implementação, como as estimativas de domínio serão apresentadas ao estudante e ao professor. Como o Cognita é um módulo integrado ao ecossistema, e não um novo software, os protótipos não descrevem uma aplicação própria: eles mostram como as funcionalidades do módulo aparecem dentro das aplicações já existentes do CEDIS, que são o Atlas do Conhecimento, o Learning Analytics, o Concept Studio + Questionários, o Deck Manager e o Learning Passport.
+Com os requisitos definidos e priorizados, foram elaborados protótipos de alta fidelidade das telas do Cognita, com o objetivo de validar, antes da implementação, como as estimativas de domínio serão apresentadas ao estudante e ao professor. Como o Cognita é um módulo distribuído no ecossistema, e não um novo software isolado, os protótipos não descrevem uma aplicação única: eles demonstram como as funcionalidades do módulo são distribuídas nas aplicações do CEDIS, que são o Atlas do Conhecimento, o Learning Analytics, o Concept Studio + Questionários, o Deck Manager e o Learning Passport.
 
 Cada tela foi desenhada a partir de um conjunto de requisitos funcionais do MVP, indicados na legenda de cada figura, de modo que todos os requisitos do MVP estão representados em pelo menos uma tela. Os requisitos dos incrementos (RF14, RF21, RF22, RF23 e RF25) não foram prototipados, pois não serão entregues no desenvolvimento. Para manter a coerência entre as telas, todos os protótipos utilizam um mesmo cenário fictício: a disciplina de Compiladores, ministrada por uma professora, e um estudante identificado apenas pelo pseudônimo do seu passaporte.
 
@@ -1103,7 +1103,7 @@ A principal tela do estudante é a página \textit{Seu domínio}, no Atlas, apre
 \legend{Fonte: Elaborado pelos autores.}
 \end{figure}
 
-Ao selecionar a opção \textit{Entender estimativa}, o estudante acessa o detalhe do conceito, apresentado na Figura~\ref{fig:prototipo-atlas-detalhe}. A tela mostra a probabilidade de domínio atual e a última variação causada por uma resposta (RF07), além de um quadro que explica o quanto confiar na estimativa e qual é a sua faixa provável (RF16). O bloco \textit{Por que 38\%?} descreve, em linguagem acessível, os motivos que levaram à estimativa, como a quantidade de acertos e erros, o efeito das respostas mais recentes e a origem das respostas (RF17). Por fim, o gráfico \textit{Seu histórico neste conceito} exibe a evolução da estimativa ao longo do tempo, com cada ponto correspondendo a uma resposta do estudante (RF09).
+Ao selecionar a opção \textit{Entender estimativa}, o estudante acessa o detalhe do conceito, apresentado na Figura~\ref{fig:prototipo-atlas-detalhe}. A tela mostra a probabilidade de domínio atual e a última variação causada por uma resposta (RF07), além de um quadro que explica o quanto confiar na estimativa e qual é a sua faixa provável (RF16). O bloco \textit{Por que 38\%?} descreve, em linguagem acessível, os motivos que levaram à estimativa, como a quantidade de acertos e erros, o efeito das respostas mais recentes e a origem das respostas (RF17). O gráfico \textit{Seu histórico neste conceito} exibe a evolução da estimativa ao longo do tempo, com cada ponto correspondendo a uma resposta do estudante (RF09).
 
 \begin{figure}[H]
 \caption{Protótipo do detalhe de um conceito no Atlas (RF07, RF09, RF16 e RF17)}
@@ -1146,7 +1146,7 @@ Ao selecionar \textit{Ver por quê} em um conceito, o professor acessa a tela da
 \legend{Fonte: Elaborado pelos autores.}
 \end{figure}
 
-A tela \textit{Modelo e qualidade dos dados}, apresentada na Figura~\ref{fig:prototipo-analytics-modelo}, reúne as informações sobre o funcionamento do modelo preditivo. O primeiro quadro identifica o modelo BKT em operação, o período dos dados de treino, os parâmetros e a divisão de teste, atendendo à rastreabilidade exigida pelo RNF13. Os gráficos e o \textit{Histórico de treinos} mostram as métricas registradas a cada treinamento (RF05) e o resultado de cada retreinamento (RF02), indicando quais versões foram promovidas e quais foram mantidas fora de operação por não atingirem os critérios definidos (RF01). Por fim, o quadro \textit{Validação dos dados recebidos} detalha quantos registros foram recebidos, tratados e descartados em cada lote, com os respectivos motivos (RF03).
+A tela \textit{Modelo e qualidade dos dados}, apresentada na Figura~\ref{fig:prototipo-analytics-modelo}, reúne as informações sobre o funcionamento do modelo preditivo. O primeiro quadro identifica o modelo BKT em operação, o período dos dados de treino, os parâmetros e a divisão de teste, atendendo à rastreabilidade exigida pelo RNF13. Os gráficos e o \textit{Histórico de treinos} mostram as métricas registradas a cada treinamento (RF05) e o resultado de cada retreinamento (RF02), indicando quais versões foram promovidas e quais foram mantidas fora de operação por não atingirem os critérios definidos (RF01). O quadro \textit{Validação dos dados recebidos} detalha quantos registros foram recebidos, tratados e descartados em cada lote, com os respectivos motivos (RF03).
 
 \begin{figure}[H]
 \caption{Protótipo do modelo e da qualidade dos dados no Learning Analytics (RF01, RF02, RF03, RF05 e RNF13)}
@@ -1156,7 +1156,7 @@ A tela \textit{Modelo e qualidade dos dados}, apresentada na Figura~\ref{fig:pro
 \legend{Fonte: Elaborado pelos autores.}
 \end{figure}
 
-No Concept Studio, a absorção da turma é sobreposta ao mapa conceitual do curso, como mostra a Figura~\ref{fig:prototipo-concept-studio}. Ao ativar a opção \textit{Mostrar absorção da turma}, cada conceito do mapa passa a exibir a proporção estimada de estudantes com domínio, e os conceitos com baixa absorção recebem destaque visual e são listados no painel lateral (RF12). Dessa forma, o professor identifica os conceitos críticos diretamente nas relações de pré-requisito e hierarquia que ele mesmo mapeou.
+No Concept Studio, a absorção da turma é sobreposta ao mapa conceitual do curso, como mostra a Figura~\ref{fig:prototipo-concept-studio}. Ao ativar a opção \textit{Mostrar absorção da turma}, cada conceito do mapa passa a exibir a proporção estimada de estudantes com domínio, e os conceitos com baixa absorção recebem destaque visual e são listados no painel lateral (RF12). O professor identifica os conceitos críticos nas relações de pré-requisito e hierarquia que ele mesmo mapeou.
 
 \begin{figure}[H]
 \caption{Protótipo do mapa conceitual com absorção no Concept Studio (RF12)}
@@ -1166,7 +1166,7 @@ No Concept Studio, a absorção da turma é sobreposta ao mapa conceitual do cur
 \legend{Fonte: Elaborado pelos autores.}
 \end{figure}
 
-No Deck Manager, o Cognita ocupa duas abas. A aba \textit{Reforço por conceito}, apresentada na Figura~\ref{fig:prototipo-deck-reforco}, lista os conceitos com menor absorção e, para o conceito selecionado, indica visualmente os \textit{decks} e atividades que precisam de reforço, a partir da taxa de erro das atividades ligadas ao conceito (RF20).
+No Deck Manager, o Cognita ocupa duas abas. A aba \textit{Reforço por conceito}, apresentada na Figura~\ref{fig:prototipo-deck-reforco}, lista os conceitos com menor absorção e, para o conceito selecionado, indica por meio de marcadores visuais os \textit{decks} e atividades que precisam de reforço, a partir da taxa de erro das atividades ligadas ao conceito (RF20).
 
 \begin{figure}[H]
 \caption{Protótipo dos materiais que precisam de reforço no Deck Manager (RF20)}
@@ -1176,7 +1176,7 @@ No Deck Manager, o Cognita ocupa duas abas. A aba \textit{Reforço por conceito}
 \legend{Fonte: Elaborado pelos autores.}
 \end{figure}
 
-Já a aba \textit{Uso no Cognita}, apresentada na Figura~\ref{fig:prototipo-deck-treino}, permite que o professor defina quais \textit{decks} da sua pasta serão considerados no treinamento do modelo (RF04). \textit{Decks} sem atividades vinculadas a conceitos ficam indisponíveis, e \textit{decks} com mapeamento parcial podem ser retirados do treino até que o mapeamento seja concluído, evitando que materiais em construção afetem as estimativas.
+A aba \textit{Uso no Cognita}, apresentada na Figura~\ref{fig:prototipo-deck-treino}, permite que o professor defina quais \textit{decks} da sua pasta serão considerados no treinamento do modelo (RF04). \textit{Decks} sem atividades vinculadas a conceitos ficam indisponíveis, e \textit{decks} com mapeamento parcial podem ser retirados do treino até que o mapeamento seja concluído, evitando que materiais em construção afetem as estimativas.
 
 \begin{figure}[H]
 \caption{Protótipo da seleção dos \textit{decks} considerados no treinamento no Deck Manager (RF04)}
@@ -1189,7 +1189,7 @@ Já a aba \textit{Uso no Cognita}, apresentada na Figura~\ref{fig:prototipo-deck
 \subsection{Privacidade dos Dados}
 \label{subsec:prototipo-privacidade}
 
-Por fim, a Figura~\ref{fig:prototipo-passport} apresenta a página \textit{Meus dados} do Learning Passport, onde o usuário controla o uso dos seus dados pelo Cognita. A chave \textit{Usar minhas respostas para estimar meu domínio} representa o consentimento ativo exigido pelo RNF14, e a opção \textit{Solicitar exclusão} permite apagar as estimativas de domínio e o histórico associados ao passaporte (RF24), dentro do prazo definido pelo RNF16, sem afetar os demais dados do estudante no ecossistema.
+A Figura~\ref{fig:prototipo-passport} apresenta a página \textit{Meus dados} do Learning Passport, onde o usuário controla o uso dos seus dados pelo Cognita. A chave \textit{Usar minhas respostas para estimar meu domínio} representa o consentimento ativo exigido pelo RNF14, e a opção \textit{Solicitar exclusão} permite apagar as estimativas de domínio e o histórico associados ao passaporte (RF24), dentro do prazo definido pelo RNF16, sem afetar os demais dados do estudante no ecossistema.
 
 \begin{figure}[H]
 \caption{Protótipo da página \textit{Meus dados} no Learning Passport (RF24, RNF14 e RNF16)}
@@ -1260,27 +1260,25 @@ de execução.
 \section{Cronograma do TCC 2}
 \label{sec:cronograma-tcc2}
 
-Enquanto a Seção~\ref{sec:cronograma} (Tabela~\ref{tab:cronograma-ondas}) organiza exclusivamente as onze \textit{Sprints} de implementação e estabilização técnica do MVP, esta seção planeja as demais atividades acadêmicas, éticas, experimentais e redacionais necessárias à execução da Fase~2 (Tabela~\ref{tab:fase2}) e à defesa do trabalho no semestre letivo 2027.1.
+Enquanto a Seção~\ref{sec:cronograma} (Tabela~\ref{tab:cronograma-ondas}) organiza as onze \textit{Sprints} de implementação e estabilização técnica do MVP, esta seção planeja as demais atividades acadêmicas, experimentais e redacionais necessárias à execução da Fase~2 (Tabela~\ref{tab:fase2}) e à defesa do trabalho no semestre letivo 2027.1.
 
 \subsection{Organização das Atividades do TCC 2}
 \label{subsec:etapas-tcc2}
 
-As frentes de trabalho do TCC~2 externas à codificação foram estruturadas em quatro eixos complementares, alinhados aos marcos das \textit{Sprints} sem duplicar o cronograma de desenvolvimento:
+As frentes de trabalho do TCC~2 externas à codificação foram estruturadas em três eixos complementares, alinhados aos marcos das \textit{Sprints} sem duplicar o cronograma de desenvolvimento:
 
 \begin{enumerate}
-    \item \textbf{Governança Ética (CEP e Plataforma Brasil):} elaboração do protocolo de pesquisa e dos Termos de Consentimento Livre e Esclarecido (TCLE), com submissão antecipada ao Comitê de Ética em Pesquisa (CEP) via Plataforma Brasil e acompanhamento até o parecer favorável (Seção~\ref{sec:aspectos-eticos}), como condição prévia ao acesso aos dados reais de estudantes e à aplicação dos instrumentos com participantes;
-
-    \item \textbf{Análise Exploratória, Instrumentos e Orientação Contínua:} após a aprovação ética, realização da caracterização exploratória dos registros em produção acumulados desde agosto de 2026 (A11), revisão dos limiares iniciais de decisão da Tabela~\ref{tab:limiares} junto ao orientador, preparação do formulário ordinal docente (A17) e do roteiro de tarefas para avaliação de usabilidade (A20), além de reuniões periódicas de acompanhamento acadêmico com o orientador;
+    \item \textbf{Análise Exploratória, Instrumentos e Orientação Contínua:} realização da caracterização exploratória dos registros em produção acumulados a partir de agosto de 2026 (A11), revisão dos limiares iniciais de decisão da Tabela~\ref{tab:limiares} junto ao orientador, preparação do formulário ordinal docente (A17) e do roteiro de tarefas para avaliação de usabilidade (A20), juntamente com reuniões periódicas de acompanhamento acadêmico com o orientador;
 
     \item \textbf{Avaliação Experimental e Validação com Participantes (OE5 e OE6):} condução da avaliação preditiva por validação cruzada em $k = 5$ partições agrupadas por estudante com as métricas AUC, ACC e RMSE (A15) e comparação frente ao modelo de referência (\textit{baseline}) baseado na taxa média de acerto por conceito (A16 e RNF05); aplicação do formulário ao docente antes da exibição das estimativas e cálculo da correlação de postos de Spearman (A17); e execução da avaliação de usabilidade baseada em tarefas com o cliente do projeto e um pesquisador do CEDIS, aplicando o questionário \textit{System Usability Scale} (SUS) \cite{brooke_sus_1996} (meta mínima de 68 pontos do RNF02) e análise qualitativa das observações (A20);
 
-    \item \textbf{Redação, Revisão e Defesa da Monografia Final:} revisão dos capítulos herdados do TCC~1, redação incremental do capítulo de Desenvolvimento acompanhando as entregas do projeto, escrita dos capítulos de Resultados e Discussão (respondendo à questão de pesquisa QP da Seção~\ref{sec:problema} e examinando as limitações da Seção~\ref{sec:limitacoes}) e de Conclusões e Trabalhos Futuros, revisões críticas com o orientador, adequação formal às normas da ABNT, submissão à banca examinadora, preparação da apresentação e ensaio, defesa pública do TCC~2 e incorporação das considerações da banca para depósito da versão definitiva.
+    \item \textbf{Redação, Revisão e Defesa da Monografia Final:} revisão dos capítulos herdados do TCC~1, redação incremental do capítulo de Desenvolvimento acompanhando as entregas do projeto, escrita dos capítulos de Resultados e Discussão (retomando o problema definido na Seção~\ref{sec:problema} e examinando as limitações da Seção~\ref{sec:limitacoes}) e de Conclusões e Trabalhos Futuros, revisões críticas com o orientador, adequação formal às normas da ABNT, submissão à banca examinadora, preparação da apresentação e ensaio, defesa pública do TCC~2 e incorporação das considerações da banca para depósito da versão definitiva.
 \end{enumerate}
 
 \subsection{Detalhamento do Cronograma}
 \label{subsec:detalhamento-cronograma-tcc2}
 
-O planejamento abrange o período de dezembro de 2026 a julho de 2027. O início em dezembro antecipa a submissão ao CEP para logo após o encerramento do TCC~1, e o restante do período acompanha o semestre letivo 2027.1 na UnB, sincronizando as janelas de avaliação experimental e de consolidação do texto com o período de \textit{code freeze} definido na Seção~\ref{sec:cronograma}. Ressalva-se que os marcos finais de entrega à banca e defesa pública poderão ser ajustados conforme o calendário oficial de TCC~2 da Faculdade de Ciências e Tecnologias em Engenharia (FCTE/UnB) para 2027.1.
+O planejamento abrange o período de fevereiro a julho de 2027, acompanhando o semestre letivo 2027.1 na UnB e sincronizando as janelas de avaliação experimental e de consolidação do texto com o período de \textit{code freeze} definido na Seção~\ref{sec:cronograma}. Os marcos finais de entrega à banca e defesa pública poderão ser ajustados conforme o calendário oficial de TCC~2 da Faculdade de Ciências e Tecnologias em Engenharia (FCTE/UnB) para 2027.1.
 
 A Tabela~\ref{tab:cronograma-tcc2} detalha cada etapa prevista no âmbito acadêmico e científico do TCC~2, e a Tabela~\ref{tab:cronograma-tcc2-mensal} sintetiza a sua distribuição mensal ao longo do período.
 
@@ -1303,9 +1301,7 @@ A Tabela~\ref{tab:cronograma-tcc2} detalha cada etapa prevista no âmbito acadê
 \hline
 \multicolumn{5}{l}{Fonte: Elaborado pelos autores.} \\
 \endlastfoot
-Submissão e tramitação ética no CEP & Aspectos Éticos (Seção~\ref{sec:aspectos-eticos}) & Elaboração do protocolo de pesquisa e dos TCLEs; submissão na Plataforma Brasil e acompanhamento de eventuais diligências até a emissão do parecer favorável. & 14/12/2026 & 14/02/2027 \\
-\hline
-Caracterização exploratória dos dados e revisão de limiares & OE4 (A11); Tabela~\ref{tab:limiares} & Análise exploratória dos registros em produção acumulados desde agosto de 2026 após aprovação ética, concluída durante a \textit{Sprint}~1 para orientar o treinamento inicial do modelo (RF01); consolidação das estatísticas descritivas da amostra e revisão inicial dos limiares de decisão com o orientador. & 15/02/2027 & 24/02/2027 \\
+Caracterização exploratória dos dados e revisão de limiares & OE4 (A11); Tabela~\ref{tab:limiares} & Análise exploratória dos registros em produção acumulados a partir de agosto de 2026, concluída durante a \textit{Sprint}~1 para orientar o treinamento inicial do modelo (RF01); consolidação das estatísticas descritivas da amostra e revisão inicial dos limiares de decisão com o orientador. & 15/02/2027 & 24/02/2027 \\
 \hline
 Reuniões de orientação e preparação dos instrumentos & Orientação; A17 e A20 & Encontros periódicos de orientação; revisão dos capítulos herdados do TCC~1; elaboração do formulário ordinal de percepção docente (A17) e do roteiro de tarefas e questionário SUS para avaliação de usabilidade (A20). & 10/03/2027 & 30/04/2027 \\
 \hline
@@ -1315,7 +1311,7 @@ Avaliação preditiva e validação junto ao docente & OE5 (A15 a A17); RNF05 & 
 \hline
 Avaliação de usabilidade com participantes & OE6 (A20); RNF02 & Condução das sessões baseadas em tarefas com o cliente do projeto e um pesquisador do CEDIS durante o \textit{code freeze}; aplicação do questionário SUS, cálculo das pontuações e análise qualitativa das observações. & 01/06/2027 & 10/06/2027 \\
 \hline
-Consolidação dos resultados, conclusão e revisão final & Monografia do TCC~2; QP e Seção~\ref{sec:limitacoes} & Redação dos capítulos de Resultados e Discussão e de Conclusões e Trabalhos Futuros; atualização de resumo, \textit{abstract}, listas e referências; revisão crítica com o orientador e adequação final às normas da ABNT. & 07/06/2027 & 22/06/2027 \\
+Consolidação dos resultados, conclusão e revisão final & Monografia do TCC~2; Seções~\ref{sec:problema} e~\ref{sec:limitacoes} & Redação dos capítulos de Resultados e Discussão e de Conclusões e Trabalhos Futuros; atualização de resumo, \textit{abstract}, listas e referências; revisão crítica com o orientador e adequação final às normas da ABNT. & 07/06/2027 & 22/06/2027 \\
 \hline
 Submissão à banca, defesa e versão definitiva & Encerramento acadêmico (TCC~2) & Entrega da versão preliminar à banca examinadora; preparação dos slides e ensaio da apresentação; defesa pública do TCC~2; incorporação das correções da banca e depósito da versão final. & 23/06/2027 & 15/07/2027 \\
 \hline
@@ -1327,27 +1323,25 @@ Submissão à banca, defesa e versão definitiva & Encerramento acadêmico (TCC~
 \label{tab:cronograma-tcc2-mensal}
 \centering
 {\small
-\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}Xcccccccc}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}Xcccccc}
 \hline
- & \multicolumn{1}{c}{\textbf{2026}} & \multicolumn{7}{c}{\textbf{2027}} \\
-\cline{2-9}
-\textbf{Etapa} & \textbf{Dez} & \textbf{Jan} & \textbf{Fev} & \textbf{Mar} & \textbf{Abr} & \textbf{Mai} & \textbf{Jun} & \textbf{Jul} \\
+ & \multicolumn{6}{c}{\textbf{2027}} \\
+\cline{2-7}
+\textbf{Etapa} & \textbf{Fev} & \textbf{Mar} & \textbf{Abr} & \textbf{Mai} & \textbf{Jun} & \textbf{Jul} \\
 \hline
-Submissão e tramitação ética no CEP & \textbullet & \textbullet & \textbullet & & & & & \\
+Caracterização exploratória dos dados e revisão de limiares & \textbullet & & & & & \\
 \hline
-Caracterização exploratória dos dados e revisão de limiares & & & \textbullet & & & & & \\
+Reuniões de orientação e preparação dos instrumentos & & \textbullet & \textbullet & & & \\
 \hline
-Reuniões de orientação e preparação dos instrumentos & & & & \textbullet & \textbullet & & & \\
+Redação incremental do capítulo de Desenvolvimento & & \textbullet & \textbullet & \textbullet & & \\
 \hline
-Redação incremental do capítulo de Desenvolvimento & & & & \textbullet & \textbullet & \textbullet & & \\
+Avaliação preditiva e validação junto ao docente & & & & \textbullet & \textbullet & \\
 \hline
-Avaliação preditiva e validação junto ao docente & & & & & & \textbullet & \textbullet & \\
+Avaliação de usabilidade com participantes & & & & & \textbullet & \\
 \hline
-Avaliação de usabilidade com participantes & & & & & & & \textbullet & \\
+Consolidação dos resultados, conclusão e revisão final & & & & & \textbullet & \\
 \hline
-Consolidação dos resultados, conclusão e revisão final & & & & & & & \textbullet & \\
-\hline
-Submissão à banca, defesa e versão definitiva & & & & & & & \textbullet & \textbullet \\
+Submissão à banca, defesa e versão definitiva & & & & & \textbullet & \textbullet \\
 \hline
 \end{tabularx}
 }
@@ -1357,12 +1351,10 @@ Submissão à banca, defesa e versão definitiva & & & & & & & \textbullet & \te
 \subsection{Gestão de Riscos do Cronograma}
 \label{subsec:riscos-cronograma-tcc2}
 
-Em alinhamento com as limitações e ameaças à validade discutidas na Seção~\ref{sec:limitacoes}, foram mapeados três riscos capazes de afetar o cumprimento das atividades do TCC~2 e as respectivas medidas de mitigação:
+A partir das limitações e ameaças à validade discutidas na Seção~\ref{sec:limitacoes}, foram mapeados dois riscos capazes de afetar o cumprimento das atividades do TCC~2 e as respectivas medidas de mitigação:
 
 \begin{itemize}
-    \item \textbf{Prazo de tramitação ética no CEP (Plataforma Brasil):} eventuais diligências ou demora na emissão do parecer podem atrasar a caracterização dos dados reais (A11) e a aplicação dos instrumentos com participantes (A17 e A20). Como mitigação, o protocolo completo e os TCLEs serão submetidos imediatamente após o encerramento do TCC~1, em dezembro de 2026, mantendo-se o cumprimento estrito da vedação ao uso de dados reais ou aplicação de questionários antes da aprovação formal;
+    \item \textbf{Disponibilidade de participantes e restrições amostrais:} a validação dos diagnósticos coletivos (A17) depende da agenda do docente usuário do ecossistema, e a avaliação de usabilidade (A20) exige sessões síncronas com o cliente e um pesquisador do CEDIS, mantendo-se a restrição amostral sob \textit{opt-in}. Para mitigar o risco de indisponibilidade de agenda e de restrição amostral, o agendamento das sessões será realizado com antecedência dentro da janela do \textit{code freeze}, e a análise quantitativa apoiar-se-á no histórico acumulado a partir de agosto de 2026 e em validação cruzada agrupada por estudante com $k = 5$ (A15);
 
-    \item \textbf{Disponibilidade de participantes e restrições amostrais:} a validação dos diagnósticos coletivos (A17) depende da agenda do docente usuário do ecossistema, e a avaliação de usabilidade (A20) exige sessões síncronas com o cliente e um pesquisador do CEDIS, além da limitação potencial de amostra sob \textit{opt-in}. Para mitigar esse risco, o agendamento das sessões será realizado com antecedência dentro da janela do \textit{code freeze}, e a análise quantitativa apoiar-se-á no histórico acumulado desde agosto de 2026 e em validação cruzada agrupada por estudante com $k = 5$ (A15);
-
-    \item \textbf{Acúmulo da redação e revisão da monografia ao final do semestre:} concentrar a escrita dos capítulos finais e a formatação ABNT apenas após o término das avaliações experimentais comprometeria os prazos de revisão com o orientador e entrega à banca. Como mitigação, adota-se redação contínua do capítulo de Desenvolvimento a partir de março de 2027, com revisões parciais nas reuniões de orientação e dedicação exclusiva nas semanas de junho à consolidação dos resultados e à revisão normativa.
+    \item \textbf{Acúmulo da redação e revisão da monografia ao final do semestre:} concentrar a escrita dos capítulos finais e a formatação ABNT apenas após o término das avaliações experimentais comprometeria os prazos de revisão com o orientador e entrega à banca. Como mitigação, adota-se redação contínua do capítulo de Desenvolvimento a partir de março de 2027, com revisões parciais nas reuniões de orientação e dedicação nas semanas de junho à consolidação dos resultados e à revisão normativa.
 \end{itemize}

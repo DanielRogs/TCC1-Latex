@@ -1,5 +1,5 @@
 \begin{table}[H]
-\caption{Níveis de maturidade em \textit{Learning Analytics} e sua correspondência no Ecossistema CEDIS e no módulo Cognita}
+\caption{Níveis de maturidade em \textit{Learning Analytics} e sua correspondência no Ecossistema CEDIS e no Módulo Distribuído Cognita}
 \label{tab:niveis-learning-analytics}
 \centering
 \begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.7cm}>{\raggedright\arraybackslash}p{2.8cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X}
@@ -10,7 +10,7 @@
 \hline
 \textbf{Diagnóstico} \cite{gaevic_learning_2015, cao_multi-granularity_2025} & Onde e por que ocorreu a lacuna de aprendizagem? & Reconciliação entre respostas e estrutura semântica do domínio (mapas conceituais e Matriz Q); isolamento de conceitos deficitários. & Cruzamento de respostas (\textit{activity\_responses}) com a Matriz Q do Concept Studio + Questionários para identificar conceitos com baixa absorção e explicar seus motivos. \\
 \hline
-\textbf{Preditivo} \cite{corbett_knowledge_1994, pelanek_bayesian_2017} & Qual é o estado latente de domínio e o desempenho futuro esperado? & Modelos probabilísticos e sequenciais de \textit{Knowledge Tracing} (como o BKT) sobre trajetórias cronológicas $X = \{(q_1, a_1), \ldots, (q_t, a_t)\}$. & Estimação contínua da probabilidade de domínio $P(L_t)$ por estudante e conceito, atualizada recursivamente a cada nova interação no Cognita. \\
+\textbf{Preditivo} \cite{corbett_knowledge_1994, pelanek_bayesian_2017} & Qual é o estado latente de domínio e o desempenho futuro esperado? & Modelos probabilísticos e sequenciais de \textit{Knowledge Tracing} (como o BKT) sobre trajetórias cronológicas de respostas. & Estimação contínua da probabilidade de domínio por estudante e conceito, atualizada a cada nova interação no Cognita. \\
 \hline
 \textbf{Prescritivo / Orientador} \cite{clow_learning_2012, liao_naviedu_2026} & Que ação pedagógica ou de estudo priorizar a seguir? & Sistemas de apoio à decisão, priorização de estudo para autorregulação do estudante e sinalização de materiais críticos ao docente. & Lista priorizada de conceitos a revisar no Atlas (visão do estudante), ranking de baixa absorção no Analytics e indicação visual de materiais para reforço no Deck Manager. \\
 \hline

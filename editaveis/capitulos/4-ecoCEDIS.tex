@@ -6,10 +6,10 @@
 O Centro de Estudo, Desenvolvimento e Inovação em Software (CEDIS) da
 Universidade de Brasília (UnB) mantém um conjunto de produtos de
 software integrados, voltados ao apoio do ensino e da aprendizagem em sala
-de aula. Esses produtos compartilham uma mesma
+de aula. Os seis produtos do ecossistema compartilham uma mesma
 base de identidade, comunicação e princípios de privacidade, formando um
 ecossistema no qual o conteúdo produzido por um docente é reaproveitado,
-enriquecido e observado por diferentes serviços ao longo de toda a jornada
+enriquecido e observado por diferentes serviços ao longo da jornada
 pedagógica. A caracterização dos produtos que compõem o Ecossistema CEDIS e
 o levantamento técnico detalhado da arquitetura de dados, do modelo de
 dados, da taxonomia de eventos e dos mecanismos de privacidade implementados
@@ -23,10 +23,10 @@ trabalho.
 
 O Ecossistema CEDIS é composto por seis produtos integrados: CEDIS Deck
 Manager, CEDIS Slides, Concept Studio + Questionários, Atlas do Conhecimento, CEDIS Learning Passport e CEDIS
-Learning Analytics. Esses produtos são projetados para operar em conjunto ao longo de um
+Learning Analytics. Os componentes do ecossistema são projetados para operar em conjunto ao longo de um
 mesmo fluxo pedagógico: do planejamento do conteúdo pelo docente até a
-geração de indicadores acionáveis sobre a aprendizagem dos estudantes. A
-Figura~\ref{fig:ecossistema-cedis} ilustra esse panorama, evidenciando os
+geração de indicadores sobre a aprendizagem dos estudantes. A
+Figura~\ref{fig:ecossistema-cedis} ilustra a composição do Ecossistema CEDIS, evidenciando os
 seis produtos e suas respectivas funcionalidades.
 
 \begin{figure}[htb]
@@ -40,9 +40,9 @@ seis produtos e suas respectivas funcionalidades.
 A integração entre os produtos é realizada por meio de APIs seguras,
 utilizando protocolos padronizados de autenticação e autorização (OAuth2 e
 OIDC) e assinatura de mensagens (HMAC), e é orientada pelos princípios de
-privacidade desde a concepção (\textit{privacy by design}) e de
+privacidade por concepção (\textit{privacy by design}) e de
 conformidade com a Lei Geral de Proteção de Dados (LGPD), doravante
-referidos como \textit{LGPD-first}. Essa combinação permite que dados
+referidos como \textit{LGPD-first}. A autenticação federada aliada à assinatura criptográfica de mensagens permite que dados
 produzidos em um serviço sejam referenciados de forma consistente por outro
 serviço sem que dados pessoais desnecessários trafeguem entre os componentes.
 
@@ -51,7 +51,7 @@ serviço sem que dados pessoais desnecessários trafeguem entre os componentes.
 
 O CEDIS Deck Manager\footnote{Disponível em \url{https://deck.cedis.tec.br}} é o produto
 responsável pelo plano operacional do ecossistema: nele o docente cria,
-organiza e publica os \textit{decks} de conteúdo que serão posteriormente
+organiza e publica os \textit{decks} de conteúdo que serão
 apresentados em sala de aula. O produto oferece exploração e gerenciamento
 de pastas e \textit{decks}, publicação com controle de versionamento,
 estatísticas de acesso e engajamento por material publicado, um FAQ do
@@ -68,14 +68,12 @@ demais produtos do ecossistema obtêm contexto (por exemplo, a qual
 
 O CEDIS Slides\footnote{Disponível em \url{https://slides.cedis.tec.br}} é o produto voltado à
 apresentação dos \textit{decks} publicados pelo Deck Manager, sendo o
-ponto de contato direto entre o conteúdo produzido pelo docente e o estudante
+ponto de contato entre o conteúdo produzido pelo docente e o estudante
 durante a aula. Ele permite apresentar e compartilhar \textit{decks} em
 formato HTML acessível em qualquer dispositivo, incorporar atividades
 interativas embutidas ao longo da apresentação, coletar respostas dos
-estudantes em tempo real, exibir um resumo ao vivo da participação nas atividades,
-exportar os dados coletados (por exemplo, em formato CSV). É neste
-produto que se origina grande parte dos dados de resposta a atividades
-que alimentam, posteriormente, o CEDIS Learning Analytics.
+estudantes em tempo real, exibir um resumo ao vivo da participação nas atividades e
+exportar os dados coletados (por exemplo, em formato CSV). O CEDIS Slides constitui a fonte das respostas às atividades interativas realizadas em sala de aula, as quais são encaminhadas à camada de ingestão do CEDIS Learning Analytics.
 
 \subsection{Concept Studio + Questionários}
 \label{subsec:concept-studio}
@@ -83,11 +81,11 @@ que alimentam, posteriormente, o CEDIS Learning Analytics.
 O Concept Studio\footnote{Disponível em \url{https://concepts.cedis.tec.br}} é o produto
 responsável pela estruturação do conhecimento em mapas conceituais.
 O módulo de questionários foi incorporado ao Concept Studio, que 
-atualmente concentra a criação de mapas conceituais interativos, a
+concentra a criação de mapas conceituais interativos, a
 manutenção de um banco de conceitos, a criação de questionários vinculados
-a esses conceitos, a geração de análises e relatórios, e a importação de
+aos conceitos mapeados, a geração de análises e relatórios, e a importação de
 \textit{decks} já publicados no Deck Manager para vinculação a conceitos.
-Esse vínculo entre atividade e conceito é um dos elementos centrais para a
+O vínculo estrutural entre atividade, questão e conceito fornece a Matriz Q necessária à
 abordagem de \textit{Knowledge Tracing} proposta neste trabalho, pois é o
 que permite associar uma resposta de estudante a um conceito específico do domínio
 de conhecimento.
@@ -107,12 +105,12 @@ progresso do estudante ao longo de sua jornada.
 O CEDIS Learning Passport\footnote{Disponível em \url{https://passport.cedis.tec.br}} é o
 produto responsável pela identidade e pelo contexto do estudante dentro do
 ecossistema. Ele oferece login sem necessidade de e-mail ou senha, um
-passaporte anônimo (gerando automaticamente uma credencial única) e persistente
+passaporte anônimo (por meio da geração de uma credencial única) e persistente
 ao longo do percurso do estudante, um histórico consolidado de aprendizagem, e controle do estudante sobre
 seus próprios dados em conformidade com a LGPD. No modelo de dados
 do Deck Manager, a integração com o Learning Passport é representada pela
 entidade \textit{LearningAnalyticsIngestLink}, que permite associar,
-apenas quando o estudante opta explicitamente por isso, um evento de
+mediante autorização (\textit{opt-in}) do titular, um evento de
 aprendizagem a uma pessoa, grupo ou contexto identificável.
 
 \subsection{CEDIS Learning Analytics}
@@ -121,17 +119,14 @@ aprendizagem a uma pessoa, grupo ou contexto identificável.
 O CEDIS Learning Analytics\footnote{Disponível em \url{https://analytics.cedis.tec.br}} é o
 produto responsável por consolidar os sinais gerados pelos demais
 componentes do ecossistema em estatísticas, \textit{dashboards},
-indicadores, correlações e \textit{insights} acionáveis para docentes.
-Atualmente, suas análises são descritivas: no nível dos conceitos, por
-exemplo, o produto contabiliza as questões respondidas correta e
-incorretamente, sem inferir o domínio dos estudantes.
-Ele tem caráter transversal ao ecossistema e é construído sobre os mesmos
+indicadores e correlações para docentes.
+As análises implementadas no CEDIS Learning Analytics são descritivas: no nível dos conceitos, por exemplo, o produto contabiliza as questões respondidas de forma correta e incorreta, sem inferir o domínio dos estudantes.
+O CEDIS Learning Analytics possui caráter transversal ao ecossistema e é construído sobre os mesmos
 princípios de privacidade por desenho e conformidade com a LGPD adotados
-pelos demais produtos. É neste produto que os dados operacionais do Deck
+pelos demais produtos. Nesse componente convergem os dados operacionais do Deck
 Manager, as respostas do Slides, os conceitos e os questionários do Concept
-Studio + Questionários e o contexto do Learning Passport convergem para
-análises agregadas, e é também o produto mais diretamente relacionado ao
-objetivo deste trabalho: agregar dados de múltiplas fontes do ecossistema
+Studio + Questionários e o contexto do Learning Passport para
+análises agregadas, sendo o produto que agrega dados de múltiplas fontes do ecossistema
 para fundamentar a estimativa do domínio de conceitos com \textit{Knowledge
 Tracing}.
 
@@ -163,12 +158,12 @@ código-fonte do repositório do CEDIS Deck Manager\footnote{Levantamento
 realizado sobre o repositório \texttt{cedis-unb/CEDIS-Deck-Manager}, ramo
 \texttt{main}, \textit{commit} \texttt{3bb454ae885aaeef6c3950c98786acc41eda073f},
 em 12 de setembro de 2026. Como critério de verdade, adotou-se o código
-efetivamente implementado, tratando a documentação do repositório como
+implementado no repositório, tratando a documentação do repositório como
 evidência secundária.}, caracterizam-se a arquitetura de dados, o modelo de dados, a
-taxonomia de eventos e os mecanismos de privacidade atualmente em operação
+taxonomia de eventos e os mecanismos de privacidade em operação
 no ecossistema. O Deck Manager foi escolhido como objeto desse
 levantamento por concentrar o cadastro de usuários, o conteúdo publicado e
-a telemetria de acesso e interação, além de já apresentar vínculos
+a telemetria de acesso e interação, além de manter vínculos
 explícitos, em seu modelo de dados, com os demais componentes do
 ecossistema (respostas de atividades, eventos de \textit{Learning
 Analytics}, banco de questões e identidade opcional).
@@ -176,9 +171,7 @@ Analytics}, banco de questões e identidade opcional).
 \subsection{Arquitetura de Dados e Componentes}
 \label{subsec:arquitetura-dados}
 
-O sistema deixou de ser uma simples dupla composta por um gerenciador de
-conteúdo e uma API de respostas, evoluindo para uma plataforma distribuída
-com responsabilidades bem definidas por componente. O Deck Manager atua
+O Ecossistema CEDIS estrutura-se em uma arquitetura distribuída orientada a serviços, composta por sete componentes de software com responsabilidades e domínios de dados delimitados. O Deck Manager atua
 como plano operacional e administrativo, concentrando \textit{decks}, usuários,
 pastas, versões, eventos, acessos, avaliações (\textit{ratings}),
 retroalimentação (\textit{feedback}) e vínculos com a camada de
@@ -223,14 +216,11 @@ CEDIS Slides (\textit{slides-api}) & Plano público de resposta & Respostas de a
 \legend{Fonte: Elaborado pelos autores a partir de levantamento técnico do repositório CEDIS Deck Manager (\textit{commit} \texttt{3bb454a}, 2026).}
 \end{table}
 
-Dentro dessa arquitetura, coexistem trilhas de dados com finalidades
-distintas: telemetria operacional de acesso e navegação, respostas
-educacionais às atividades, eventos padronizados de \textit{Learning
-Analytics} e, opcionalmente, dados de identidade. Essas trilhas não devem
+A arquitetura de dados do ecossistema compreende quatro trilhas de dados com finalidades distintas: telemetria operacional de acesso e navegação, respostas educacionais às atividades, eventos padronizados de \textit{Learning Analytics} e, mediante consentimento, dados de identidade. Essas quatro trilhas não devem
 ser tratadas como equivalentes entre si, pois cada uma possui semântica,
-política de retenção e nível de sensibilidade próprios. Essa distinção tem
-implicações diretas para a forma como dados de múltiplas fontes podem ser
-combinados de maneira íntegra e reprodutível em uma abordagem de
+política de retenção e nível de sensibilidade próprios. A separação entre trilhas tem
+implicações para a forma como dados de múltiplas fontes são
+combinados de maneira íntegra e reprodutível na abordagem de
 \textit{Knowledge Tracing}.
 
 \subsection{Modelo de Dados}
@@ -241,8 +231,7 @@ acesso e telemetria, versionamento de conteúdo, avaliação e
 retroalimentação, mapeamento de questões e vínculo com a camada de
 \textit{Learning Analytics}. A Tabela~\ref{tab:entidades-deck-manager}
 apresenta as entidades centrais confirmadas no código-fonte do
-componente, com sua chave de identificação, seus principais
-relacionamentos e os campos mais relevantes para fins analíticos e de
+componente, com sua chave de identificação, seus relacionamentos e os campos relevantes para fins analíticos e de
 privacidade.
 
 \begin{table}[htb]
@@ -259,7 +248,7 @@ privacidade.
 \hline
 \textit{Deck} & Pertence a uma pasta; possui versões, marcações e eventos & Status, data de publicação, versão, configurações, \textit{checksum} \\
 \hline
-\textit{ContentVersion} & Um \textit{deck} possui várias versões & Número da versão, data de criação, \textit{checksum}, URL do pacote \\
+\textit{ContentVersion} & Relação $1:N$ com \textit{Deck} (histórico de versões publicadas) & Número da versão, data de criação, \textit{checksum}, URL do pacote \\
 \hline
 \textit{DeckAccess} & Associado a um \textit{deck}; usuário opcional & Sessão, \textit{hash} do IP de origem, agente do usuário, data e hora do acesso \\
 \hline
@@ -267,7 +256,7 @@ privacidade.
 \hline
 \textit{QuestionActivityMap} & Vincula um \textit{deck}/atividade a uma questão externa (\textit{cedis-atlas}) & Identificador da atividade, identificador da questão, data de criação \\
 \hline
-\textit{LearningAnalyticsIngestLink} & Vincula um evento de \textit{Learning Analytics} a uma resposta e, opcionalmente, a uma identidade & Identificador do evento de ingestão, identificadores de pessoa/grupo/contexto, metadados \\
+\textit{LearningAnalyticsIngestLink} & Vincula um evento de \textit{Learning Analytics} a uma resposta e, mediante consentimento (\textit{opt-in}), a uma identidade & Identificador do evento de ingestão, identificadores de pessoa/grupo/contexto, metadados \\
 \hline
 \textit{DeckRating} & Um único \textit{rating} por par usuário/\textit{deck} & Número de estrelas, comentário, data de criação \\
 \hline
@@ -277,17 +266,15 @@ privacidade.
 \legend{Fonte: Elaborado pelos autores a partir de levantamento técnico do repositório CEDIS Deck Manager (\textit{commit} \texttt{3bb454a}, 2026).}
 \end{table}
 
-Do ponto de vista do objetivo deste trabalho, duas entidades merecem
-destaque. A primeira é \textit{QuestionActivityMap}, que estabelece o
+Duas entidades do modelo de dados do Deck Manager desempenham papel estrutural para o rastreamento de conhecimento. A primeira é \textit{QuestionActivityMap}, que estabelece o
 vínculo entre uma atividade de um \textit{deck} e uma questão do banco de
 questões do \textit{cedis-atlas}, permitindo associar respostas a conceitos
-específicos, o que é pré-requisito para qualquer modelagem de \textit{Knowledge
+específicos, o que é pré-requisito para a modelagem de \textit{Knowledge
 Tracing}. A segunda é \textit{LearningAnalyticsIngestLink}, que formaliza
 a reconciliação entre um evento padronizado de aprendizagem, uma resposta
-persistida e, opcionalmente, uma identidade, constituindo o ponto de
+persistida e, mediante consentimento, uma identidade, constituindo o ponto de
 integração de dados de múltiplas fontes do ecossistema em um único
-registro analítico. Cabe ressaltar que essas referências entre serviços
-são lógicas, e não chaves estrangeiras físicas de um mesmo banco de
+registro analítico. As referências entre serviços representadas em \textit{QuestionActivityMap} e \textit{LearningAnalyticsIngestLink} são referências lógicas \textit{cross-service}, e não chaves estrangeiras físicas de um mesmo banco de
 dados: a integridade referencial entre \textit{QuestionActivityMap},
 \textit{LearningAnalyticsIngestLink} e as respostas mantidas pelo CEDIS
 Slides depende de contratos de API, validação e mecanismos de
@@ -297,11 +284,11 @@ Deck Manager.
 \subsection{Taxonomia de Eventos de Interação}
 \label{subsec:taxonomia-eventos}
 
-A camada de \textit{analytics} do Deck Manager valida explicitamente cinco
+A camada de \textit{analytics} do Deck Manager valida cinco
 tipos de evento de interação; eventos fora desse conjunto são rejeitados
 ou ignorados, o que garante uma taxonomia mínima estável para fins de
 análise. A Tabela~\ref{tab:eventos-deck-manager} descreve a semântica
-operacional de cada evento e as principais métricas que podem ser
+operacional de cada evento e as métricas que podem ser
 derivadas a partir dele.
 
 \begin{table}[htb]
@@ -316,7 +303,7 @@ derivadas a partir dele.
 \hline
 \textit{activity\_impression} & Atividade apresentada/visível ao estudante & Número de impressões, alcance da atividade \\
 \hline
-\textit{activity\_started} & Início explícito da atividade pelo estudante & Taxa de início, abandono anterior à submissão \\
+\textit{activity\_started} & Início da atividade pelo estudante & Taxa de início, abandono anterior à submissão \\
 \hline
 \textit{activity\_submitted} & Submissão da atividade registrada como evento & Taxa de submissão, funil de participação \\
 \hline
@@ -326,33 +313,31 @@ derivadas a partir dele.
 \legend{Fonte: Elaborado pelos autores a partir de levantamento técnico do repositório CEDIS Deck Manager (\textit{commit} \texttt{3bb454a}, 2026).}
 \end{table}
 
-Esses cinco eventos formam o funil operacional \textit{deck\_open}
+Os cinco eventos listados na Tabela~\ref{tab:eventos-deck-manager} formam o funil operacional \textit{deck\_open}
 $\rightarrow$ \textit{activity\_impression} $\rightarrow$
 \textit{activity\_started} $\rightarrow$ \textit{activity\_submitted}
 $\rightarrow$ \textit{summary\_view}, que descreve a jornada de um estudante
-dentro de uma única atividade. Duas limitações desses dados devem
-ser destacadas. Primeiro, o evento \textit{activity\_submitted} é
-registrado independentemente da resposta persistida em
+dentro de uma única atividade. Para fins de rastreamento de conhecimento longitudinal, a trilha de eventos de interação apresenta duas restrições técnicas. Primeiro, o evento \textit{activity\_submitted} é
+registrado em fluxo separado da resposta persistida em
 \textit{activity\_responses}, e os dois registros podem divergir em caso
 de falha parcial de envio. Segundo, como o identificador anônimo de
-visitante é recalculado diariamente, a telemetria anônima não permite
+visitante é recalculado a cada 24 horas, a telemetria anônima não permite
 reconstruir a trajetória de um mesmo estudante ao longo de dias distintos.
 
 \subsection{Privacidade, Anonimização e Conformidade com a LGPD}
 \label{subsec:privacidade}
 
-O Deck Manager implementa mecanismos de privacidade desde a concepção,
-principalmente na telemetria de interação. O visitante é identificado por
+O Deck Manager implementa mecanismos de privacidade por concepção (\textit{Privacy by Design})
+na telemetria de interação. O visitante é identificado por
 um código pseudonimizado (\textit{anon\_visitor\_hash}), gerado por
-HMAC-SHA256 com rotação diária a partir de atributos minimizados, como o
+HMAC-SHA256 com rotação a cada 24 horas a partir de atributos minimizados, como o
 prefixo de rede do endereço IP e as classes de idioma e de dispositivo, sem
-armazenar o endereço IP completo ou o agente de usuário bruto. Além disso, o
-sistema respeita o sinalizador \textit{Do Not Track} (DNT), filtra o
+armazenar o endereço IP completo ou o agente de usuário bruto. O componente também respeita o sinalizador \textit{Do Not Track} (DNT), filtra o
 tráfego automatizado (\textit{bots}) e aplica \textit{k}-anonimato aos
-relatórios agregados. Como o identificador muda a cada dia, essa telemetria
+relatórios agregados. Como o identificador muda a cada 24 horas, a telemetria baseada em \textit{anon\_visitor\_hash}
 não permite acompanhar um mesmo estudante ao longo do tempo, o que só é
 possível por meio da identidade consentida no Learning Passport. A
-Tabela~\ref{tab:privacidade-deck-manager} resume esses mecanismos e seu
+Tabela~\ref{tab:privacidade-deck-manager} resume os sete mecanismos de privacidade implementados no componente e seu
 efeito sobre a análise dos dados.
 
 \begin{table}[htb]
@@ -381,33 +366,35 @@ Identidade opcional (\textit{opt-in}) & Habilita contexto individual apenas quan
 \legend{Fonte: Elaborado pelos autores a partir de levantamento técnico do repositório CEDIS Deck Manager (\textit{commit} \texttt{3bb454a}, 2026).}
 \end{table}
 
-Esses mecanismos estabelecem duas distinções importantes para este
+A arquitetura de privacidade do ecossistema estabelece duas distinções conceituais e regulatórias para este
 trabalho. A primeira é que pseudonimizar não equivale a anonimizar: o
 \textit{anon\_visitor\_hash}, ainda que rotativo, é um pseudônimo, e
-não um dado anônimo em sentido estrito. A segunda é que a base legal que
-ampara a operação da plataforma e o consentimento para fins de pesquisa
-não são sinônimos: o uso de dados do ecossistema em uma pesquisa científica,
-como a proposta de \textit{Knowledge Tracing} deste trabalho, deve
-considerar a governança ética aplicável a pesquisas com seres humanos,
-independentemente da base legal que ampara a operação da plataforma.
+não um dado anônimo em sentido estrito. A segunda distinção separa a
+telemetria operacional de sessão (baseada em identificador diário
+efêmero sem vínculo longitudinal com o discente) e o processamento
+diagnóstico longitudinal de domínio conceitual. O rastreamento
+longitudinal do Módulo Distribuído Cognita vincula a estimativa de
+domínio à conta do estudante para viabilizar a devolutiva
+individualizada, requerendo consentimento específico (\textit{opt-in}) no
+Learning Passport, garantia de revogação com exclusão em cascata dos
+registros derivados e aplicação de limiar de agregação anônima
+($k \ge 5$) nas visões docentes.
 
 \subsection{Métricas Existentes}
 \label{subsec:metricas-existentes}
 
 A partir dos eventos de interação e das entidades do modelo de dados, o
-Deck Manager já deriva um conjunto de métricas operacionais e
-descritivas, entre as quais se destacam: número de aberturas de
+Deck Manager deriva um conjunto de indicadores operacionais e
+descritivos, compreendendo: número de aberturas de
 \textit{deck} (\textit{deck opens}), número de visitantes distintos por
 dia (\textit{visitor-days}), número de impressões de atividade, taxa de
 início (\textit{starts / impressions}), taxa de submissão
 (\textit{submissions / starts}), número de respostas persistidas, média de
 respostas em escala Likert e média das avaliações (\textit{ratings}) de
-um \textit{deck}. Essas métricas descrevem o uso e o engajamento, mas não
-são evidência direta de aprendizagem. A relação entre a exposição a um
-conteúdo e a resposta a uma atividade não estabelece, por si só,
-causalidade pedagógica, e os próprios mecanismos de privacidade (DNT,
+um \textit{deck}. Os indicadores descritivos calculados pelo Deck Manager mensuram o uso e o engajamento, mas não
+constituem evidência de aprendizagem. A relação entre a exposição a um
+conteúdo e a resposta a uma atividade não estabelece causalidade pedagógica, e os próprios mecanismos de privacidade (DNT,
 filtragem de \textit{bots} e \textit{k}-anonimato) introduzem ausência
-intencional de dados. Por isso, este trabalho não reutiliza diretamente
-essas métricas: combina as respostas às atividades e aos questionários com
+intencional de dados. Em razão dessa limitação diagnóstica, o módulo distribuído Cognita não reutiliza os indicadores descritivos do Deck Manager: combina as respostas às atividades e aos questionários com
 o mapeamento atividade-conceito do Concept Studio + Questionários, de modo a estimar o domínio de conceitos de cada estudante por
 meio do \textit{Knowledge Tracing}.
